@@ -110,8 +110,9 @@ function header({ lang, root, label, home, links, file = pageName }) {
     <div class="wrap header-inner">
       <a href="${nav ? '#' : file(lang)}" class="logo-link" aria-label="Noor Vision - ${esc(label)}, ${ui.top}"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
 ${nav ? `      <nav class="main-nav" id="main-nav" aria-label="${ui.mainNav}">
-${home.end ? '' : `        <a href="${home.href}" class="nav-link nav-home" style="--i:0">${icon('arrow-left')} ${esc(home.label)}</a>\n`}${links.map((l, n) => `        <a href="${l.href}" class="nav-link"${l.section ? ` data-section="${l.section}"` : ''} style="--i:${n + 1}">${esc(l.label)}</a>`).join('\n')}
-${home.end ? `        <a href="${home.href}" class="nav-link nav-home-end" style="--i:${links.length + 1}">${icon('house')} ${esc(home.label)}</a>` : ''}
+${home.end
+    ? `        <a href="${home.href}" class="nav-link nav-home-top" style="--i:0">${icon('house')} ${esc(home.label)}</a>\n`
+    : `        <a href="${home.href}" class="nav-link nav-home" style="--i:0">${icon('arrow-left')} ${esc(home.label)}</a>\n`}${links.map((l, n) => `        <a href="${l.href}" class="nav-link"${l.section ? ` data-section="${l.section}"` : ''} style="--i:${n + 1}">${esc(l.label)}</a>`).join('\n')}
       </nav>
 ` : ''}      <div class="header-end">
         <div class="lang-switch" aria-label="${ui.langs}">${langItem('en')}${langItem('de')}</div>

@@ -127,9 +127,9 @@ img { max-width: 100%; display: block; }
 }
 
 .nav-home { color: $nv-off-white; border: 1px solid rgba($nv-off-white, 0.15); margin-right: 0.5rem; }
-// "Home" on sub-pages (hotel): last in the menu, set apart by a divider so it doesn't read as a section link
-.nav-home-end { color: $nv-off-white; margin-left: 0.5rem; position: relative;
-  &::before { content: ''; position: absolute; left: -0.375rem; top: 25%; bottom: 25%; width: 1px; background: rgba($nv-off-white, 0.2); } }
+// "Home" on sub-pages (hotel): first in the menu, a divider separates it from this page's sections
+.nav-home-top { color: $nv-off-white; margin-right: 0.5rem; position: relative;
+  &::after { content: ''; position: absolute; right: -0.375rem; top: 25%; bottom: 25%; width: 1px; background: rgba($nv-off-white, 0.2); } }
 
 .header-end { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; }
 
@@ -467,7 +467,7 @@ img { max-width: 100%; display: block; }
     }
   }
   .nav-home { align-self: flex-start; margin: 0 0 0.25rem; }
-  .nav-home-end { margin: 0.5rem 0 0; padding-top: 0.875rem; &::before { left: 0.75rem; right: 0.75rem; top: 0; bottom: auto; width: auto; height: 1px; } }
+  .nav-home-top { margin: 0 0 0.5rem; &::after { left: 0.75rem; right: 0.75rem; top: auto; bottom: -0.25rem; width: auto; height: 1px; } }
   @media (prefers-reduced-motion: reduce) { .main-nav, .main-nav .nav-link { transition: none !important; } }
   .hero-inner { grid-template-columns: 1fr; }
   .hero-media { order: -1; }
