@@ -602,14 +602,13 @@
             "title": "An- und Abreise",
             "text": [
               "Dienstag, 8. Dezember: Check-in ab 15:00 Uhr",
-              "Samstag, 12. Dezember: Check-out bis 12:00 Uhr",
-              "Mindestalter für den Check-in: 18"
+              "Samstag, 12. Dezember: Check-out bis 12:00 Uhr"
             ]
           },
           {
             "icon": "users-three",
             "title": "Unser Treffpunkt",
-            "text": "Wir treffen uns in der Hotel-Lobby: Dienstag um 18:15 Uhr und vor jeder Fahrt und jedem Abendessen. Die Zeiten stehen in der Planung."
+            "text": "Wir treffen uns in der Hotel-Lobby: **Dienstag um 18:15 Uhr** und vor jeder Fahrt und jedem Abendessen. Die Zeiten stehen in der Planung."
           }
         ]
       },

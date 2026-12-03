@@ -228,7 +228,8 @@ function hotelPage(slug, d) {
   const ui = UI[d.lang];
   const h = d.hotel;
   const img = (p) => (p.startsWith(`${slug}/`) ? p.slice(slug.length + 1) : root + p);
-  const text = (t) => (Array.isArray(t) ? bullets(t) : `<p>${esc(t)}</p>`);
+  const bold = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); // **text** in hotel content = bold
+  const text = (t) => (Array.isArray(t) ? bullets(t) : `<p>${bold(t)}</p>`);
   const link = (l) => (l ? `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" class="map-link">${icon(l.icon || 'arrow-square-out')}<span>${esc(l.label)}</span></a>` : '');
   return head({ lang: d.lang, title: h.title, description: h.description, root }) + header({
     lang: d.lang, root, label: h.hero.name, file: hotelName,
