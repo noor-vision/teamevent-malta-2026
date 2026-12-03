@@ -241,9 +241,10 @@ img { max-width: 100%; display: block; }
   font-size: 20px;
 }
 
+.grid-4 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1rem;
 }
 
@@ -259,7 +260,7 @@ img { max-width: 100%; display: block; }
 .checklist {
   list-style: none; margin: 0; padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   gap: 1rem;
   > .card { flex-direction: row; align-items: center; gap: 0.875rem; padding: 1rem 1.125rem; font-weight: 500; }
 }
@@ -298,9 +299,10 @@ img { max-width: 100%; display: block; }
 
 .card.day { padding: 0; gap: 0; }
 
-.card.day > img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 40%; }
+.card.day > img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 40%; border-radius: $border-radius-lg $border-radius-lg 0 0; }
 
 .card.day > .day-header {
+  border-radius: 0; // square under the picture; only the picture's top corners are rounded
   display: flex; align-items: flex-start; gap: 1.25rem;
   padding: 1.25rem 1.5rem;
   background: $color-primary; color: $nv-off-white;
@@ -412,6 +414,8 @@ img { max-width: 100%; display: block; }
 
 .footer-inner { display: grid; gap: 2rem; }
 .footer-claim { color: var(--brand); font-weight: 600; margin-top: 0.75rem !important; }
+.footer-credits { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 0.75rem; opacity: 0.7;
+  a { color: inherit; text-decoration: underline; text-underline-offset: 2px; } }
 .footer-meta { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.8125rem; img { height: 30px; width: auto; } }
 
 .print-button {
@@ -449,6 +453,7 @@ img { max-width: 100%; display: block; }
 
   // tables become stacked rows
   .table { thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); } }
+  .table-container { overflow-x: clip; } // stacked rows never need sideways scrolling; the hidden thead must not create a scrollbar
   .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
   .table tr { padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--border); }
   .table td { padding: 0.125rem 0; border: 0; }

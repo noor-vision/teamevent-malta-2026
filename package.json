@@ -6,7 +6,8 @@
   "scripts": {
     "build": "node scripts/build.mjs && sass styles/styles.scss styles/styles.css --style=expanded --source-map",
     "watch": "sass styles/styles.scss styles/styles.css --style=expanded --source-map --watch",
-    "serve": "python -m http.server 8000"
+    "serve": "python -m http.server 8000",
+    "images": "node scripts/images.mjs"
   },
   "devDependencies": {
     "sass": "^1.77.0"

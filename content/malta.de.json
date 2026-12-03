@@ -15,7 +15,7 @@
       "Planung ansehen",
       "Veranstaltungsdetails"
     ],
-    "image": "assets/images/hero.jpg",
+    "image": "assets/images/hero.webp",
     "alt": "Sonnige Blue Lagoon auf Malta mit kristallklarem türkisfarbenem Wasser"
   },
   "nav": [
@@ -160,7 +160,7 @@
     "lead": "Vier Tage Strategie, Sonne und Teamgeist.",
     "days": [
       {
-        "image": "assets/images/arrivals-hall.jpg",
+        "image": "assets/images/arrivals-hall.webp",
         "alt": "Flughafen-Ankunftsbereich mit Reisenden",
         "number": "17",
         "month": "Jun",
@@ -189,7 +189,7 @@
         ]
       },
       {
-        "image": "assets/images/malta-sunny.jpg",
+        "image": "assets/images/malta-sunny.webp",
         "alt": "Sonnige Ansicht von Valletta, Malta",
         "number": "18",
         "month": "Jun",
@@ -227,7 +227,7 @@
         ]
       },
       {
-        "image": "assets/images/catamaran-water.jpg",
+        "image": "assets/images/catamaran-water.webp",
         "alt": "Weißer Katamaran an einem Pier im ruhigen Wasser",
         "number": "19",
         "month": "Jun",
@@ -271,7 +271,7 @@
         ]
       },
       {
-        "image": "assets/images/plane-flying.jpg",
+        "image": "assets/images/plane-flying.webp",
         "alt": "Flugzeug steigt in einen strahlend blauen Himmel auf",
         "number": "20",
         "month": "Jun",

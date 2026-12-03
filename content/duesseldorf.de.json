@@ -15,8 +15,8 @@
       "Planung ansehen",
       "Veranstaltungsdetails"
     ],
-    "image": "duesseldorf/images/team-indoor.jpg",
-    "alt": "Das Noor Vision Team"
+    "image": "duesseldorf/images/christmas-market.webp",
+    "alt": "Der Weihnachtsmarkt am Burgplatz in Düsseldorf mit Riesenrad am Abend"
   },
   "nav": [
     "Übersicht",
@@ -159,8 +159,8 @@
     "lead": "Fünf Tage Check-ins, Surfen und Teamzeit.",
     "days": [
       {
-        "image": "duesseldorf/images/duo-lounge.jpg",
-        "alt": "Zwei Kollegen im Gespräch in Loungesesseln",
+        "image": "duesseldorf/images/moxy-entrance.webp",
+        "alt": "Eingang des Moxy Düsseldorf City am Abend",
         "number": "8",
         "month": "Dez",
         "name": "Dienstag, 8. Dezember",
@@ -194,11 +194,12 @@
               "href": "https://www.google.com/maps/search/?api=1&query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf"
             }
           }
-        ]
+        ],
+        "focus": "50% 8%"
       },
       {
-        "image": "duesseldorf/images/trio-window.jpg",
-        "alt": "Drei Kollegen arbeiten an einem Stehtisch",
+        "image": "duesseldorf/images/check-in-meeting.webp",
+        "alt": "Zwei Kolleginnen im Gespräch am Tisch mit Laptop",
         "number": "9",
         "month": "Dez",
         "name": "Mittwoch, 9. Dezember",
@@ -254,11 +255,12 @@
               "href": "https://www.google.com/maps/search/?api=1&query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf"
             }
           }
-        ]
+        ],
+        "focus": "50% 25%"
       },
       {
-        "image": "duesseldorf/images/duo-corridor.jpg",
-        "alt": "Zwei Kollegen lachen vor einem Laptop",
+        "image": "duesseldorf/images/indoor-surf.webp",
+        "alt": "Ein Surfer auf einer stehenden Indoor-Welle",
         "number": "10",
         "month": "Dez",
         "name": "Donnerstag, 10. Dezember",
@@ -355,11 +357,12 @@
               "href": "https://www.google.com/maps/search/?api=1&query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf"
             }
           }
-        ]
+        ],
+        "focus": "50% 60%"
       },
       {
-        "image": "duesseldorf/images/team-balcony-cheer.jpg",
-        "alt": "Das Team jubelt auf einem Balkon",
+        "image": "duesseldorf/images/team-showdown.webp",
+        "alt": "Kolleg:innen beim Armdrücken, die anderen jubeln und filmen",
         "number": "11",
         "month": "Dez",
         "name": "Freitag, 11. Dezember",
@@ -436,8 +439,8 @@
         ]
       },
       {
-        "image": "duesseldorf/images/team-balcony.jpg",
-        "alt": "Das Team auf einem Balkon",
+        "image": "duesseldorf/images/departure-suitcase.webp",
+        "alt": "Reisender mit Rollkoffer auf dem Weg",
         "number": "12",
         "month": "Dez",
         "name": "Samstag, 12. Dezember",
@@ -523,5 +526,213 @@
     "end": "2026-12-12",
     "dates": "8. - 12. Dezember 2026",
     "summary": "Year-End Check-ins, Surfen und Weihnachtsmarktzeit."
+  },
+  "credits": [
+    {
+      "text": "Indoor-Surfen: Dieter72.z, CC BY-SA 4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:Indoor_Wellenreitanlage_citywave_in_der_Schweiz.jpg"
+    },
+    {
+      "text": "Weihnachtsmarkt und Hotel: Kürschner, CC0 (Wikimedia Commons)",
+      "href": "https://commons.wikimedia.org/wiki/User:K%C3%BCrschner"
+    },
+    {
+      "text": "Meeting und Teamaktivität: Unsplash",
+      "href": "https://unsplash.com/license"
+    },
+    {
+      "text": "Koffer: Nilo Velez, CC0 (WordPress Photo Directory)",
+      "href": "https://wordpress.org/photos/photo/91267d7109/"
+    }
+  ],
+  "hotel": {
+    "nav": "Hotel",
+    "button": "Hotel-Infos",
+    "back": "Zum Event",
+    "title": "Moxy Düsseldorf City | Hotel-Infos | Noor Vision Team-Event",
+    "description": "Alles zu unserem Hotel in Düsseldorf: Check-in, Frühstück, Bar, Fitness, Parken.",
+    "factsLabel": "Das Hotel auf einen Blick",
+    "hero": {
+      "label": "Unser Hotel, 8. - 12. Dezember",
+      "name": "Moxy Düsseldorf City",
+      "address": "Oststraße 86, 40210 Düsseldorf",
+      "text": "Hier schlafen wir, frühstücken und treffen uns jeden Tag. Alles, was ihr über das Hotel wissen müsst.",
+      "phone": "+49 211 30297970",
+      "map": {
+        "label": "In Maps öffnen",
+        "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+      },
+      "image": "duesseldorf/images/moxy-lounge.webp",
+      "alt": "Die Lounge des Moxy Düsseldorf City, abends durchs Fenster gesehen"
+    },
+    "facts": [
+      {
+        "icon": "sign-in",
+        "label": "Check-in",
+        "value": "ab 15:00 Uhr"
+      },
+      {
+        "icon": "sign-out",
+        "label": "Check-out",
+        "value": "bis 12:00 Uhr"
+      },
+      {
+        "icon": "martini",
+        "label": "Bar & Rezeption",
+        "value": "Rund um die Uhr"
+      },
+      {
+        "icon": "barbell",
+        "label": "Fitness",
+        "value": "Kostenlos für Gäste"
+      }
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "nav": "Aufenthalt",
+        "icon": "key",
+        "title": "Euer Aufenthalt",
+        "lead": "Check-in, Check-out und unser Treffpunkt.",
+        "items": [
+          {
+            "icon": "martini",
+            "title": "Check-in an der Bar",
+            "text": "Im Moxy ist die Bar die Rezeption: Dort bekommt ihr euren Zimmerschlüssel. Sie ist rund um die Uhr geöffnet."
+          },
+          {
+            "icon": "calendar-check",
+            "title": "An- und Abreise",
+            "text": [
+              "Dienstag, 8. Dezember: Check-in ab 15:00 Uhr",
+              "Samstag, 12. Dezember: Check-out bis 12:00 Uhr",
+              "Mindestalter für den Check-in: 18"
+            ]
+          },
+          {
+            "icon": "users-three",
+            "title": "Unser Treffpunkt",
+            "text": "Wir treffen uns in der Hotel-Lobby: Dienstag um 18:15 Uhr und vor jeder Fahrt und jedem Abendessen. Die Zeiten stehen in der Planung."
+          }
+        ]
+      },
+      {
+        "id": "breakfast",
+        "nav": "Frühstück",
+        "icon": "coffee",
+        "title": "Frühstück",
+        "lead": "Jeden Morgen Buffet im Hotel.",
+        "items": [
+          {
+            "icon": "coffee",
+            "title": "Frühstücksbuffet",
+            "text": "An der Frühstücksbar: Kaffee wie Cappuccino, Saft und ein Buffet."
+          },
+          {
+            "icon": "clock",
+            "title": "Unsere Frühstückszeiten",
+            "text": [
+              "Mittwoch: 07:30 - 08:30 Uhr",
+              "Donnerstag: 07:00 - 08:00 Uhr (Surftag, Abfahrt 08:30 Uhr)",
+              "Freitag: 07:30 - 08:30 Uhr",
+              "Samstag: 08:00 - 09:00 Uhr"
+            ]
+          },
+          {
+            "icon": "leaf",
+            "title": "Allergien oder besondere Ernährung?",
+            "text": "Gebt uns bitte so früh wie möglich Bescheid, damit wir Hotel und Restaurants informieren können."
+          }
+        ]
+      },
+      {
+        "id": "food",
+        "nav": "Bar & Snacks",
+        "icon": "martini",
+        "title": "Bar & Snacks",
+        "lead": "Essen und Getränke zu jeder Tageszeit.",
+        "items": [
+          {
+            "icon": "martini",
+            "title": "Bar Moxy",
+            "text": "Kaffee, Wein, Cocktails und kleine Gerichte, dazu Spiele. Rund um die Uhr geöffnet."
+          },
+          {
+            "icon": "basket",
+            "title": "24/7 Pick Up",
+            "text": "Sandwiches, Obst, Süßes und Wein zum Mitnehmen, zu jeder Uhrzeit."
+          },
+          {
+            "icon": "bowl-steam",
+            "title": "Um die Ecke",
+            "text": "Naniwa Noodles & Soups, etwa 200 m entfernt.",
+            "link": {
+              "label": "Naniwa in Maps",
+              "icon": "map-pin",
+              "href": "https://www.google.com/maps/search/?api=1&query=Naniwa+Noodles+%26+Soups+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gym",
+        "nav": "Fitness",
+        "icon": "barbell",
+        "title": "Fitness",
+        "lead": "Für ein frühes Workout.",
+        "items": [
+          {
+            "icon": "barbell",
+            "title": "Fitnessraum",
+            "text": "Moderne Cardio- und Kraftgeräte. Kostenlos für Hotelgäste."
+          },
+          {
+            "icon": "clock",
+            "title": "Öffnungszeiten",
+            "text": "Fragt an der Bar nach den aktuellen Öffnungszeiten des Fitnessraums."
+          }
+        ]
+      },
+      {
+        "id": "getting-there",
+        "nav": "Anreise",
+        "icon": "train",
+        "title": "Anreise",
+        "lead": "Mit Bahn, Auto und in der Stadt.",
+        "items": [
+          {
+            "icon": "train",
+            "title": "Vom Hauptbahnhof",
+            "text": "Der Düsseldorfer Hauptbahnhof ist zu Fuß erreichbar.",
+            "link": {
+              "label": "Fußweg vom Hbf",
+              "icon": "map-pin",
+              "href": "https://www.google.com/maps/dir/?api=1&origin=D%C3%BCsseldorf+Hauptbahnhof&destination=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf&travelmode=walking"
+            }
+          },
+          {
+            "icon": "car",
+            "title": "Parken",
+            "text": [
+              "Hotelparkplatz: 5 € pro Stunde, 24 € pro Tag",
+              "Alternative: Parkhaus Kreuzstraße, etwa 300 m entfernt"
+            ]
+          },
+          {
+            "icon": "taxi",
+            "title": "Während des Onsites",
+            "text": "Zum Surfkurs und zur Teamaktivität treffen wir uns in der Lobby und bestellen gemeinsam Uber."
+          }
+        ]
+      }
+    ],
+    "note": {
+      "title": "Gut zu wissen",
+      "text": "Hotelangaben laut Marriott (Stand 3. Dezember 2026). Öffnungszeiten können sich ändern: Im Zweifel an der Bar fragen."
+    },
+    "source": {
+      "label": "Hotelseite auf marriott.com",
+      "href": "https://www.marriott.com/en-us/hotels/duscc-moxy-duesseldorf-city/overview/"
+    }
   }
 }

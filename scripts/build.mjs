@@ -50,18 +50,22 @@ const icon = (n) => `<i class="ph ph-${n}" aria-hidden="true"></i>`;
 const bullets = (items) => `<ul class="bullets">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
 const map = (m) => (m ? `<a href="${esc(m.href)}" target="_blank" rel="noopener noreferrer" class="map-link">${icon('map-pin')}<span>${esc(m.label)}</span></a>` : '');
 const pageName = (lang) => (lang === 'de' ? 'index-de.html' : 'index.html');
+const hotelName = (lang) => (lang === 'de' ? 'hotel-de.html' : 'hotel.html');
+// Pictures are <name>.webp (1600 px) with a <name>-800.webp sibling for phones, made by `npm run images`.
+const pic = (src, alt, { lazy = true, sizes = '(min-width: 1180px) 1120px, 100vw', attrs = '' } = {}) =>
+  `<img src="${src}" srcset="${src.replace(/\.webp$/, '-800.webp')} 800w, ${src} 1600w" sizes="${sizes}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"${attrs}>`;
 const VERSIONS = { gsap: '3.15.1', phosphor: '2.1.2', basecoat: '1.3.0' };
 const SECTIONS = ['packing', 'overview', 'logistics', 'itinerary', 'dining']; // page order
 const NAV_INDEX = { overview: 0, logistics: 1, packing: 2, itinerary: 3, dining: 4 }; // order of labels in content nav[]
 
 const UI = {
   en: { skip: 'Skip to main content', top: 'back to top', mainNav: 'Main navigation', langs: 'Change language', search: 'Search...', searchLabel: 'Search this page',
-        menu: 'Toggle navigation menu', print: 'Print / Save PDF', all: 'All events', dress: 'Dress code:', rights: 'All rights reserved.',
+        menu: 'Toggle navigation menu', print: 'Print / Save PDF', all: 'All events', dress: 'Dress code:', rights: 'All rights reserved.', photos: 'Photos:',
         hubDesc: 'All Noor Vision GmbH team events.', hubLead: 'Where we have been, and where we meet next.', open: 'Open event',
         place: 'Place', address: 'Address', what: 'What', restaurant: 'Restaurant', details: 'Details', day: 'Day',
         status: { current: 'Current event', upcoming: 'Upcoming event', past: 'Past event' } },
   de: { skip: 'Zum Hauptinhalt springen', top: 'zurück nach oben', mainNav: 'Hauptnavigation', langs: 'Sprache wechseln', search: 'Suchen...', searchLabel: 'Diese Seite durchsuchen',
-        menu: 'Navigationsmenü umschalten', print: 'Drucken / Als PDF speichern', all: 'Alle Events', dress: 'Dress code:', rights: 'Alle Rechte vorbehalten.',
+        menu: 'Navigationsmenü umschalten', print: 'Drucken / Als PDF speichern', all: 'Alle Events', dress: 'Dress code:', rights: 'Alle Rechte vorbehalten.', photos: 'Fotos:',
         hubDesc: 'Alle Team-Events der Noor Vision GmbH.', hubLead: 'Wo wir waren und wo wir uns als Nächstes treffen.', open: 'Zum Event',
         place: 'Ort', address: 'Adresse', what: 'Was', restaurant: 'Restaurant', details: 'Details', day: 'Tag',
         status: { current: 'Aktuelles Event', upcoming: 'Kommendes Event', past: 'Vergangenes Event' } },
@@ -93,19 +97,21 @@ function head({ lang, title, description, root }) {
 `;
 }
 
-function header({ lang, root, label, nav }) {
+// links: [{ href, label, section? }]; a link with `section` is highlighted while that section is in view.
+function header({ lang, root, label, home, links, file = pageName }) {
   const ui = UI[lang];
+  const nav = links?.length;
   const langItem = (l) => {
     const inner = `<span class="lang-flag" aria-hidden="true">${FLAGS[l]}</span>${l.toUpperCase()}`;
     const name = l === 'en' ? 'English' : 'Deutsch';
-    return l === lang ? `<span class="lang-link is-current" aria-current="page" title="${name}">${inner}</span>` : `<a class="lang-link" href="${pageName(l)}" lang="${l}" title="${name}">${inner}</a>`;
+    return l === lang ? `<span class="lang-link is-current" aria-current="page" title="${name}">${inner}</span>` : `<a class="lang-link" href="${file(l)}" lang="${l}" title="${name}">${inner}</a>`;
   };
   return `  <header class="site-header">
     <div class="wrap header-inner">
-      <a href="${nav ? '#' : pageName(lang)}" class="logo-link" aria-label="Noor Vision - ${esc(label)}, ${ui.top}"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
+      <a href="${nav ? '#' : file(lang)}" class="logo-link" aria-label="Noor Vision - ${esc(label)}, ${ui.top}"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
 ${nav ? `      <nav class="main-nav" id="main-nav" aria-label="${ui.mainNav}">
-        <a href="../${pageName(lang)}" class="nav-link nav-home">${icon('arrow-left')} ${ui.all}</a>
-${SECTIONS.map((id) => `        <a href="#${id}" class="nav-link" data-section="${id}">${esc(nav[NAV_INDEX[id]])}</a>`).join('\n')}
+        <a href="${home.href}" class="nav-link nav-home">${icon('arrow-left')} ${esc(home.label)}</a>
+${links.map((l) => `        <a href="${l.href}" class="nav-link"${l.section ? ` data-section="${l.section}"` : ''}>${esc(l.label)}</a>`).join('\n')}
       </nav>
 ` : ''}      <div class="header-end">
         <div class="lang-switch" aria-label="${ui.langs}">${langItem('en')}${langItem('de')}</div>
@@ -116,6 +122,13 @@ ${nav ? `        <input type="search" id="site-search" class="input header-searc
   </header>
 `;
 }
+
+// credits: [{ text, href }] for photos whose licence asks for a name (CC BY / BY-SA)
+const siteFooter = (root, ui, ft, credits) => `  <footer class="site-footer"><div class="wrap footer-inner">
+<div><h2>${esc(ft.title)}</h2><p>${esc(ft.text)}</p><p class="footer-claim">${esc(ft.claim)}</p></div>
+<div class="footer-meta"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"><p>© 2026 Noor Vision GmbH. ${ui.rights}</p></div>
+</div>${credits?.length ? `<div class="wrap footer-credits"><p>${ui.photos} ${credits.map((c) => (c.href ? `<a href="${esc(c.href)}" target="_blank" rel="noopener noreferrer">${esc(c.text)}</a>` : esc(c.text))).join(' · ')}</p></div>` : ''}</footer>
+`;
 
 const blockHead = (s, id, tag = 'h2') =>
   `<header class="block-head" data-reveal><span class="block-icon">${icon(s.icon)}</span><div><${tag} id="${id}">${esc(s.title)}</${tag}><p>${esc(s.lead)}</p></div></header>`;
@@ -129,7 +142,7 @@ function eventPage(slug, d) {
   const { hero, overview: ov, logistics: lo, packing: pk, planning: pl, dining: dn, footer: ft } = d;
 
   const day = (x, n) => `<article class="card day" id="day-${n + 1}" data-reveal>
-<img src="${img(x.image)}" alt="${esc(x.alt)}" loading="lazy">
+${pic(img(x.image), x.alt, { attrs: x.focus ? ` style="object-position: ${esc(x.focus)}"` : '' })}
 <header class="day-header">
 <div class="date-tile"><span class="date-number">${esc(x.number)}</span><span class="date-month">${esc(x.month)}</span></div>
 <div><p class="day-name">${esc(x.name)}</p><h3>${esc(x.theme)}</h3>${x.dress ? `<p class="dress-code">${icon('t-shirt')}<span><strong>${ui.dress}</strong> ${esc(x.dress)}</span></p>` : ''}</div>
@@ -178,7 +191,8 @@ ${table([ui.day, ui.restaurant, ui.details], dn.restaurants.map((r) => ({ cells:
 </section>`,
   };
 
-  return head({ lang: d.lang, title: d.title, description: d.description, root }) + header({ lang: d.lang, root, label: hero.title.join(' '), nav: d.nav }) + `
+  return head({ lang: d.lang, title: d.title, description: d.description, root }) + header({ lang: d.lang, root, label: hero.title.join(' '), home: { href: `../${pageName(d.lang)}`, label: ui.all },
+    links: [...SECTIONS.map((id) => ({ href: `#${id}`, label: d.nav[NAV_INDEX[id]], section: id })), ...(d.hotel ? [{ href: hotelName(d.lang), label: d.hotel.nav }] : [])] }) + `
   <main id="main-content">
 <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner">
 <div class="hero-copy">
@@ -186,9 +200,9 @@ ${table([ui.day, ui.restaurant, ui.details], dn.restaurants.map((r) => ({ cells:
 <h1 id="hero-title">${esc(hero.title[0])} <span>${esc(hero.title[1])}</span></h1>
 <p class="hero-subtitle">${esc(hero.subtitle)}</p>
 <p class="hero-text">${esc(hero.text)}</p>
-<div class="hero-actions"><a href="#itinerary" class="btn" data-variant="brand" data-size="lg">${esc(hero.buttons[0])} ${icon('arrow-down')}</a><a href="#overview" class="btn" data-variant="on-dark" data-size="lg">${esc(hero.buttons[1])}</a></div>
+<div class="hero-actions"><a href="#itinerary" class="btn" data-variant="brand" data-size="lg">${esc(hero.buttons[0])} ${icon('arrow-down')}</a><a href="#overview" class="btn" data-variant="on-dark" data-size="lg">${esc(hero.buttons[1])}</a>${d.hotel ? `<a href="${hotelName(d.lang)}" class="btn" data-variant="on-dark" data-size="lg">${icon('bed')} ${esc(d.hotel.button)}</a>` : ''}</div>
 </div>
-<figure class="hero-media"><img src="${img(hero.image)}" alt="${esc(hero.alt)}" width="800" height="500"></figure>
+<figure class="hero-media">${pic(img(hero.image), hero.alt, { lazy: false, sizes: '(min-width: 980px) 560px, 100vw', attrs: ' width="800" height="500"' })}</figure>
 </div></section>
 
 <div class="wrap page">
@@ -196,13 +210,58 @@ ${SECTIONS.map((id) => sections[id]).join('\n\n')}
 </div>
   </main>
 
-  <footer class="site-footer"><div class="wrap footer-inner">
-<div><h2>${esc(ft.title)}</h2><p>${esc(ft.text)}</p><p class="footer-claim">${esc(ft.claim)}</p></div>
-<div class="footer-meta"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"><p>© 2026 Noor Vision GmbH. ${ui.rights}</p></div>
-</div></footer>
-
+${siteFooter(root, ui, ft, d.credits)}
   <button type="button" class="btn print-button" data-variant="secondary" id="btn-print">${icon('printer')} ${ui.print}</button>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/ScrollTrigger.min.js"></script>
+  <script src="${root}script.js"></script>
+</body>
+</html>
+`;
+}
+
+// Hotel page: <event>/hotel.html. Content: the `hotel` block of the event's content file.
+function hotelPage(slug, d) {
+  const root = '../';
+  const ui = UI[d.lang];
+  const h = d.hotel;
+  const img = (p) => (p.startsWith(`${slug}/`) ? p.slice(slug.length + 1) : root + p);
+  const text = (t) => (Array.isArray(t) ? bullets(t) : `<p>${esc(t)}</p>`);
+  const link = (l) => (l ? `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" class="map-link">${icon(l.icon || 'arrow-square-out')}<span>${esc(l.label)}</span></a>` : '');
+  return head({ lang: d.lang, title: h.title, description: h.description, root }) + header({
+    lang: d.lang, root, label: h.hero.name, file: hotelName,
+    home: { href: pageName(d.lang), label: h.back },
+    links: h.sections.map((s) => ({ href: `#${s.id}`, label: s.nav, section: s.id })),
+  }) + `
+  <main id="main-content">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner">
+<div class="hero-copy">
+<span class="badge hero-badge" data-variant="outline">${icon('bed')} ${esc(h.hero.label)}</span>
+<h1 id="hero-title">${esc(h.hero.name)}</h1>
+<p class="hero-subtitle">${esc(h.hero.address)}</p>
+<p class="hero-text">${esc(h.hero.text)}</p>
+<div class="hero-actions"><a href="${esc(h.hero.map.href)}" target="_blank" rel="noopener noreferrer" class="btn" data-variant="brand" data-size="lg">${icon('map-pin')} ${esc(h.hero.map.label)}</a><a href="tel:${h.hero.phone.replace(/[^\d+]/g, '')}" class="btn" data-variant="on-dark" data-size="lg">${icon('phone')} ${esc(h.hero.phone)}</a></div>
+</div>
+<figure class="hero-media">${pic(img(h.hero.image), h.hero.alt, { lazy: false, sizes: '(min-width: 980px) 560px, 100vw', attrs: ' width="800" height="500"' })}</figure>
+</div></section>
+
+<div class="wrap page">
+<section class="block" aria-label="${esc(h.factsLabel)}"><div class="grid-4">
+${h.facts.map((f) => `<article class="card stat" data-reveal><header><p class="stat-label">${icon(f.icon)} ${esc(f.label)}</p><h3>${esc(f.value)}</h3></header></article>`).join('\n')}
+</div></section>
+
+${h.sections.map((s) => `<section class="block" id="${s.id}" aria-labelledby="${s.id}-title">
+${blockHead(s, `${s.id}-title`)}
+<div class="grid-3">
+${s.items.map((i) => `<article class="card" data-reveal><header><span class="tile-icon">${icon(i.icon)}</span><h3>${esc(i.title)}</h3></header><section>${text(i.text)}</section>${i.link ? `<footer>${link(i.link)}</footer>` : ''}</article>`).join('\n')}
+</div></section>`).join('\n\n')}
+
+<div class="alert" data-reveal>${icon('info')}<h3>${esc(h.note.title)}</h3><section><p>${esc(h.note.text)} <a href="${esc(h.source.href)}" target="_blank" rel="noopener noreferrer">${esc(h.source.label)}</a></p></section></div>
+</div>
+  </main>
+
+${siteFooter(root, ui, d.footer, d.credits)}
   <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/ScrollTrigger.min.js"></script>
   <script src="${root}script.js"></script>
@@ -226,7 +285,7 @@ function hub(lang, events) {
     .map((e) => ({ ...e, status: status(e.event) }))
     .sort((a, b) => order[a.status] - order[b.status] || b.event.start.localeCompare(a.event.start))
     .map((e) => `<article class="card event-card is-${e.status}" data-reveal>
-<img src="${e.hero.image}" alt="${esc(e.hero.alt)}">
+${pic(e.hero.image, e.hero.alt, { sizes: '(min-width: 760px) 420px, 100vw' })}
 <div class="event-body">
 <header><span class="badge" data-variant="${e.status === 'past' ? 'outline' : 'brand'}">${ui.status[e.status]}</span><h2>${esc(e.hero.title.join(' '))}</h2>
 <p class="event-date">${icon('calendar-blank')}<time datetime="${e.event.start}">${esc(e.event.dates)}</time></p></header>
@@ -260,10 +319,11 @@ for (const f of files) {
   const [slug, lang] = f.split('.');
   const d = read(`content/${f}`);
   if (d.lang !== lang) throw new Error(`${f}: lang field says ${d.lang}`);
-  const images = [d.hero.image, ...d.planning.days.map((x) => x.image)];
+  const images = [d.hero.image, ...d.planning.days.map((x) => x.image), ...(d.hotel ? [d.hotel.hero.image] : [])];
   for (const p of images) if (!existsSync(p)) throw new Error(`${f}: missing image ${p}`);
   mkdirSync(slug, { recursive: true });
   write(`${slug}/${pageName(lang)}`, eventPage(slug, d));
+  if (d.hotel) write(`${slug}/${hotelName(lang)}`, hotelPage(slug, d));
   byLang[lang].push({ slug, ...d });
 }
 for (const slug of new Set(files.map((f) => f.split('.')[0]))) {
@@ -272,4 +332,4 @@ for (const slug of new Set(files.map((f) => f.split('.')[0]))) {
   if (en.event.start !== de.event.start || en.event.end !== de.event.end) throw new Error(`${slug}: EN and DE dates differ`);
 }
 for (const lang of ['en', 'de']) write(pageName(lang), hub(lang, byLang[lang]));
-console.log(`tokens: ${Object.keys(flat).length} · events: ${files.length / 2} · pages: ${files.length + 2}`);
+console.log(`tokens: ${Object.keys(flat).length} · events: ${files.length / 2} · hotel pages: ${byLang.en.filter((e) => e.hotel).length * 2}`);

@@ -15,7 +15,7 @@
       "View planning",
       "Event Details"
     ],
-    "image": "assets/images/hero.jpg",
+    "image": "assets/images/hero.webp",
     "alt": "Sunny Blue Lagoon in Malta with crystal clear turquoise water"
   },
   "nav": [
@@ -160,7 +160,7 @@
     "lead": "Four days of strategy, sun, and team bonding.",
     "days": [
       {
-        "image": "assets/images/arrivals-hall.jpg",
+        "image": "assets/images/arrivals-hall.webp",
         "alt": "Airport arrivals hallway with travelers",
         "number": "17",
         "month": "Jun",
@@ -189,7 +189,7 @@
         ]
       },
       {
-        "image": "assets/images/malta-sunny.jpg",
+        "image": "assets/images/malta-sunny.webp",
         "alt": "Sunny view of Valletta, Malta",
         "number": "18",
         "month": "Jun",
@@ -227,7 +227,7 @@
         ]
       },
       {
-        "image": "assets/images/catamaran-water.jpg",
+        "image": "assets/images/catamaran-water.webp",
         "alt": "White catamaran docked on calm water",
         "number": "19",
         "month": "Jun",
@@ -268,7 +268,7 @@
         ]
       },
       {
-        "image": "assets/images/plane-flying.jpg",
+        "image": "assets/images/plane-flying.webp",
         "alt": "Airplane flying up through a bright blue sky",
         "number": "20",
         "month": "Jun",

@@ -27,7 +27,10 @@ docs/design-libraries.md  Why GSAP, Phosphor icons, View Transitions, and the to
    - `title` or `text` of a program item can be a list: it is shown as bullet points.
    - Icons are Phosphor names (phosphoricons.com), e.g. `calendar-blank`, `map-pin`, `suitcase-rolling`.
    - Picture paths are from the site root, e.g. `<new-slug>/images/hero.jpg`.
-3. Put the pictures in `<new-slug>/images/`.
+3. Put the pictures (JPG/PNG, any size) in `<new-slug>/images/` and run `npm run images` (needs ffmpeg). Each becomes `<name>.webp` (1600 px) plus `<name>-800.webp` for phones, and the original is removed. In the content files, point to `<new-slug>/images/<name>.webp`.
+   - A day picture can get `"focus": "50% 20%"` (CSS object-position) when the crop cuts off what matters.
+   - Pictures under CC BY / BY-SA need a line in `credits` (shown in the footer).
+   - Optional `hotel` block: generates `<new-slug>/hotel.html` + `hotel-de.html` (see `content/duesseldorf.en.json`). Only facts the hotel publishes; link the source.
 4. Run `npm install` (once), then `npm run build`.
 5. Check with `npm run serve` -> http://localhost:8000, then commit and push. GitHub Pages updates within a few minutes.
 
