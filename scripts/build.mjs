@@ -110,13 +110,13 @@ function header({ lang, root, label, home, links, file = pageName }) {
     <div class="wrap header-inner">
       <a href="${nav ? '#' : file(lang)}" class="logo-link" aria-label="Noor Vision - ${esc(label)}, ${ui.top}"><img src="${root}assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
 ${nav ? `      <nav class="main-nav" id="main-nav" aria-label="${ui.mainNav}">
-        <a href="${home.href}" class="nav-link nav-home">${icon('arrow-left')} ${esc(home.label)}</a>
-${links.map((l) => `        <a href="${l.href}" class="nav-link"${l.section ? ` data-section="${l.section}"` : ''}>${esc(l.label)}</a>`).join('\n')}
+${home.end ? '' : `        <a href="${home.href}" class="nav-link nav-home" style="--i:0">${icon('arrow-left')} ${esc(home.label)}</a>\n`}${links.map((l, n) => `        <a href="${l.href}" class="nav-link"${l.section ? ` data-section="${l.section}"` : ''} style="--i:${n + 1}">${esc(l.label)}</a>`).join('\n')}
+${home.end ? `        <a href="${home.href}" class="nav-link nav-home-end" style="--i:${links.length + 1}">${icon('house')} ${esc(home.label)}</a>` : ''}
       </nav>
 ` : ''}      <div class="header-end">
         <div class="lang-switch" aria-label="${ui.langs}">${langItem('en')}${langItem('de')}</div>
 ${nav ? `        <input type="search" id="site-search" class="input header-search" placeholder="${ui.search}" aria-label="${ui.searchLabel}">
-        <button type="button" class="btn menu-toggle" data-variant="ghost" data-size="icon" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${ui.menu}">${icon('list')}</button>
+        <button type="button" class="btn menu-toggle" data-variant="ghost" data-size="icon" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${ui.menu}"><i class="ph ph-list icon-open" aria-hidden="true"></i><i class="ph ph-x icon-close" aria-hidden="true"></i></button>
 ` : ''}      </div>
     </div>
   </header>
@@ -239,7 +239,7 @@ ${s.items.map((i) => `<article class="card" data-reveal><header><span class="til
   const link = (l) => (l ? `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" class="map-link">${icon(l.icon || 'arrow-square-out')}<span>${esc(l.label)}</span></a>` : '');
   return head({ lang: d.lang, title: h.title, description: h.description, root }) + header({
     lang: d.lang, root, label: h.hero.name, file: hotelName,
-    home: { href: pageName(d.lang), label: h.back },
+    home: { href: pageName(d.lang), label: h.back, end: true }, // "Home" sits last in the menu, not as a back pill
     links: h.sections.map((s) => ({ href: `#${s.id}`, label: s.nav, section: s.id })),
   }) + `
   <main id="main-content">

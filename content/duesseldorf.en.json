@@ -198,8 +198,8 @@
         "focus": "50% 8%"
       },
       {
-        "image": "duesseldorf/images/team-check-ins.webp",
-        "alt": "Three Noor Vision colleagues working together at a laptop by the window",
+        "image": "duesseldorf/images/team-meeting-room.webp",
+        "alt": "Noor Vision team in a meeting room, a colleague presenting at the screen",
         "number": "9",
         "month": "Dec",
         "name": "Wednesday, 9th December",
@@ -256,7 +256,7 @@
             }
           }
         ],
-        "focus": "50% 35%"
+        "focus": "50% 45%"
       },
       {
         "image": "duesseldorf/images/indoor-surf.webp",
@@ -545,7 +545,7 @@
   "hotel": {
     "nav": "Hotel",
     "button": "Hotel info",
-    "back": "Event page",
+    "back": "Home",
     "title": "Moxy Düsseldorf City | Hotel info | Noor Vision Team Event",
     "description": "Everything about our hotel in Düsseldorf: check-in, breakfast, bar, gym, parking.",
     "factsLabel": "Hotel at a glance",
