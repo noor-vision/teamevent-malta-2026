@@ -216,6 +216,15 @@
             }
           },
           {
+            "time": "09:00 - 11:00",
+            "title": "Review, outlook and further development of our strategy",
+            "text": "Presentation by Maiwand and Daniel.",
+            "map": {
+              "label": "COLLECTION Business Center",
+              "href": "https://www.google.com/maps/search/?api=1&query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf"
+            }
+          },
+          {
             "time": "11:00 - 11:45",
             "title": "Lunch",
             "text": "Christmas market, \"grab and go\".",
