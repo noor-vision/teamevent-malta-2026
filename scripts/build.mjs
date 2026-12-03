@@ -229,6 +229,12 @@ function hotelPage(slug, d) {
   const h = d.hotel;
   const img = (p) => (p.startsWith(`${slug}/`) ? p.slice(slug.length + 1) : root + p);
   const bold = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); // **text** in hotel content = bold
+  // A section with `top: true` comes before the facts row (user: "Getting There" first).
+  const section = (s) => `<section class="block" id="${s.id}" aria-labelledby="${s.id}-title">
+${blockHead(s, `${s.id}-title`)}
+<div class="grid-3">
+${s.items.map((i) => `<article class="card" data-reveal><header><span class="tile-icon">${icon(i.icon)}</span><h3>${esc(i.title)}</h3></header><section>${text(i.text)}</section>${i.link ? `<footer>${link(i.link)}</footer>` : ''}</article>`).join('\n')}
+</div></section>`;
   const text = (t) => (Array.isArray(t) ? bullets(t) : `<p>${bold(t)}</p>`);
   const link = (l) => (l ? `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" class="map-link">${icon(l.icon || 'arrow-square-out')}<span>${esc(l.label)}</span></a>` : '');
   return head({ lang: d.lang, title: h.title, description: h.description, root }) + header({
@@ -249,17 +255,13 @@ function hotelPage(slug, d) {
 </div></section>
 
 <div class="wrap page">
+${h.sections.filter((s) => s.top).map(section).join('\n\n')}
+
 <section class="block" aria-label="${esc(h.factsLabel)}"><div class="grid-4">
 ${h.facts.map((f) => `<article class="card stat" data-reveal><header><p class="stat-label">${icon(f.icon)} ${esc(f.label)}</p><h3>${esc(f.value)}</h3></header></article>`).join('\n')}
 </div></section>
 
-${h.sections.map((s) => `<section class="block" id="${s.id}" aria-labelledby="${s.id}-title">
-${blockHead(s, `${s.id}-title`)}
-<div class="grid-3">
-${s.items.map((i) => `<article class="card" data-reveal><header><span class="tile-icon">${icon(i.icon)}</span><h3>${esc(i.title)}</h3></header><section>${text(i.text)}</section>${i.link ? `<footer>${link(i.link)}</footer>` : ''}</article>`).join('\n')}
-</div></section>`).join('\n\n')}
-
-<div class="alert" data-reveal>${icon('info')}<h3>${esc(h.note.title)}</h3><section><p>${esc(h.note.text)} <a href="${esc(h.source.href)}" target="_blank" rel="noopener noreferrer">${esc(h.source.label)}</a></p></section></div>
+${h.sections.filter((s) => !s.top).map(section).join('\n\n')}
 </div>
   </main>
 

@@ -586,6 +586,39 @@
     ],
     "sections": [
       {
+        "id": "getting-there",
+        "nav": "Anreise",
+        "icon": "train",
+        "title": "Anreise",
+        "lead": "Mit Bahn, Auto und in der Stadt.",
+        "items": [
+          {
+            "icon": "train",
+            "title": "Vom Hauptbahnhof",
+            "text": "Der Düsseldorfer Hauptbahnhof ist zu Fuß erreichbar.",
+            "link": {
+              "label": "Fußweg vom Hbf",
+              "icon": "map-pin",
+              "href": "https://www.google.com/maps/dir/?api=1&origin=D%C3%BCsseldorf+Hauptbahnhof&destination=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf&travelmode=walking"
+            }
+          },
+          {
+            "icon": "car",
+            "title": "Parken",
+            "text": [
+              "Hotelparkplatz: 5 € pro Stunde, 24 € pro Tag",
+              "Alternative: Parkhaus Kreuzstraße, etwa 300 m entfernt"
+            ]
+          },
+          {
+            "icon": "taxi",
+            "title": "Während des Onsites",
+            "text": "Zum Surfkurs und zur Teamaktivität treffen wir uns in der Lobby und bestellen gemeinsam Uber."
+          }
+        ],
+        "top": true
+      },
+      {
         "id": "stay",
         "nav": "Aufenthalt",
         "icon": "key",
@@ -688,47 +721,7 @@
             "text": "Fragt an der Bar nach den aktuellen Öffnungszeiten des Fitnessraums."
           }
         ]
-      },
-      {
-        "id": "getting-there",
-        "nav": "Anreise",
-        "icon": "train",
-        "title": "Anreise",
-        "lead": "Mit Bahn, Auto und in der Stadt.",
-        "items": [
-          {
-            "icon": "train",
-            "title": "Vom Hauptbahnhof",
-            "text": "Der Düsseldorfer Hauptbahnhof ist zu Fuß erreichbar.",
-            "link": {
-              "label": "Fußweg vom Hbf",
-              "icon": "map-pin",
-              "href": "https://www.google.com/maps/dir/?api=1&origin=D%C3%BCsseldorf+Hauptbahnhof&destination=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf&travelmode=walking"
-            }
-          },
-          {
-            "icon": "car",
-            "title": "Parken",
-            "text": [
-              "Hotelparkplatz: 5 € pro Stunde, 24 € pro Tag",
-              "Alternative: Parkhaus Kreuzstraße, etwa 300 m entfernt"
-            ]
-          },
-          {
-            "icon": "taxi",
-            "title": "Während des Onsites",
-            "text": "Zum Surfkurs und zur Teamaktivität treffen wir uns in der Lobby und bestellen gemeinsam Uber."
-          }
-        ]
       }
-    ],
-    "note": {
-      "title": "Gut zu wissen",
-      "text": "Hotelangaben laut Marriott (Stand 3. Dezember 2026). Öffnungszeiten können sich ändern: Im Zweifel an der Bar fragen."
-    },
-    "source": {
-      "label": "Hotelseite auf marriott.com",
-      "href": "https://www.marriott.com/en-us/hotels/duscc-moxy-duesseldorf-city/overview/"
-    }
+    ]
   }
 }

@@ -586,6 +586,39 @@
     ],
     "sections": [
       {
+        "id": "getting-there",
+        "nav": "Getting there",
+        "icon": "train",
+        "title": "Getting There",
+        "lead": "By train, by car, and around town.",
+        "items": [
+          {
+            "icon": "train",
+            "title": "From the main station",
+            "text": "Düsseldorf Hauptbahnhof is within walking distance of the hotel.",
+            "link": {
+              "label": "Walking route from Hbf",
+              "icon": "map-pin",
+              "href": "https://www.google.com/maps/dir/?api=1&origin=D%C3%BCsseldorf+Hauptbahnhof&destination=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf&travelmode=walking"
+            }
+          },
+          {
+            "icon": "car",
+            "title": "Parking",
+            "text": [
+              "Hotel parking: €5 per hour, €24 per day",
+              "Alternative: Parkhaus Kreuzstraße, about 300 m away"
+            ]
+          },
+          {
+            "icon": "taxi",
+            "title": "During the onsite",
+            "text": "For the surf course and the team activity we meet in the lobby and order Ubers together."
+          }
+        ],
+        "top": true
+      },
+      {
         "id": "stay",
         "nav": "Your stay",
         "icon": "key",
@@ -688,47 +721,7 @@
             "text": "Ask at the bar for the current opening hours of the gym."
           }
         ]
-      },
-      {
-        "id": "getting-there",
-        "nav": "Getting there",
-        "icon": "train",
-        "title": "Getting There",
-        "lead": "By train, by car, and around town.",
-        "items": [
-          {
-            "icon": "train",
-            "title": "From the main station",
-            "text": "Düsseldorf Hauptbahnhof is within walking distance of the hotel.",
-            "link": {
-              "label": "Walking route from Hbf",
-              "icon": "map-pin",
-              "href": "https://www.google.com/maps/dir/?api=1&origin=D%C3%BCsseldorf+Hauptbahnhof&destination=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf&travelmode=walking"
-            }
-          },
-          {
-            "icon": "car",
-            "title": "Parking",
-            "text": [
-              "Hotel parking: €5 per hour, €24 per day",
-              "Alternative: Parkhaus Kreuzstraße, about 300 m away"
-            ]
-          },
-          {
-            "icon": "taxi",
-            "title": "During the onsite",
-            "text": "For the surf course and the team activity we meet in the lobby and order Ubers together."
-          }
-        ]
       }
-    ],
-    "note": {
-      "title": "Good to know",
-      "text": "Hotel details as published by Marriott (checked 3 December 2026). Opening hours can change: when in doubt, ask at the bar."
-    },
-    "source": {
-      "label": "Hotel page on marriott.com",
-      "href": "https://www.marriott.com/en-us/hotels/duscc-moxy-duesseldorf-city/overview/"
-    }
+    ]
   }
 }
