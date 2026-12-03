@@ -8,189 +8,178 @@
   <title>Düsseldorf Onsite 2026 | Noor Vision GmbH Team-Event</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basecoat-css@1.3.0/dist/basecoat.cdn.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
   <link rel="stylesheet" href="../styles/styles.css">
   <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
-  <header class="site-header" role="banner">
-    <div class="header-inner">
-      <div class="header-start">
-        <a href="#" class="logo-link" aria-label="Noor Vision - Düsseldorf Onsite 2026, zurück nach oben">
-          <img src="../assets/logo.png" alt="Noor Vision GmbH Logo" class="logo-img" width="103" height="46">
-        </a>
-      </div>
-      <nav class="main-nav" id="main-nav" role="navigation" aria-label="Hauptnavigation">
-        <ul class="nav-list">
-          <li><a href="../index-de.html" class="nav-link nav-home"><i class="ph ph-arrow-left" aria-hidden="true"></i> Alle Events</a></li>
-          <li><a href="#overview" class="nav-link" data-section="overview">Übersicht</a></li>
-          <li><a href="#logistics" class="nav-link" data-section="logistics">Logistik</a></li>
-          <li><a href="#packing" class="nav-link" data-section="packing">Packliste</a></li>
-          <li><a href="#itinerary" class="nav-link" data-section="itinerary">Planung</a></li>
-          <li><a href="#dining" class="nav-link" data-section="dining">Essen</a></li>
-        </ul>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="logo-link" aria-label="Noor Vision - Düsseldorf Onsite 2026, zurück nach oben"><img src="../assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
+      <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+        <a href="../index-de.html" class="nav-link nav-home"><i class="ph ph-arrow-left" aria-hidden="true"></i> Alle Events</a>
+        <a href="#packing" class="nav-link" data-section="packing">Packliste</a>
+        <a href="#overview" class="nav-link" data-section="overview">Übersicht</a>
+        <a href="#logistics" class="nav-link" data-section="logistics">Logistik</a>
+        <a href="#itinerary" class="nav-link" data-section="itinerary">Planung</a>
+        <a href="#dining" class="nav-link" data-section="dining">Essen</a>
       </nav>
       <div class="header-end">
-        <div class="lang-switch" aria-label="Sprache wechseln">
-          <a href="index.html" lang="en" title="English"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg></span><span class="lang-label">EN</span></a>
-          <span class="lang-current" aria-current="page" title="Deutsch"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="10" y="0" fill="#000"/><rect width="60" height="10" y="10" fill="#DD0000"/><rect width="60" height="10" y="20" fill="#FFCE00"/></svg></span><span class="lang-label">DE</span></span>
-        </div>
-        <input type="search" id="site-search" class="header-search" placeholder="Suchen..." aria-label="Diese Seite durchsuchen">
-        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Navigationsmenü umschalten"><i class="ph ph-list" aria-hidden="true"></i></button>
+        <div class="lang-switch" aria-label="Sprache wechseln"><a class="lang-link" href="index.html" lang="en" title="English"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg></span>EN</a><span class="lang-link is-current" aria-current="page" title="Deutsch"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="10" y="0" fill="#000"/><rect width="60" height="10" y="10" fill="#DD0000"/><rect width="60" height="10" y="20" fill="#FFCE00"/></svg></span>DE</span></div>
+        <input type="search" id="site-search" class="input header-search" placeholder="Suchen..." aria-label="Diese Seite durchsuchen">
+        <button type="button" class="btn menu-toggle" data-variant="ghost" data-size="icon" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Navigationsmenü umschalten"><i class="ph ph-list" aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-<section class="hero" id="hero" aria-labelledby="hero-title"><div class="hero-inner"><div class="hero-content">
-<span class="hero-label" id="hero-label"><i class="ph ph-calendar-blank" aria-hidden="true"></i><span>Es ist Weihnachtsmarktzeit!</span></span>
-<h1 id="hero-title"><span>Düsseldorf Onsite</span> 2026</h1>
+<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-inner">
+<div class="hero-copy">
+<span class="badge hero-badge" data-variant="outline"><i class="ph ph-calendar-blank" aria-hidden="true"></i> Es ist Weihnachtsmarktzeit!</span>
+<h1 id="hero-title">Düsseldorf Onsite <span>2026</span></h1>
 <p class="hero-subtitle">Ankündigung Team-Event</p>
-<p class="hero-description">Das nächste Team-Event der Noor Vision GmbH führt uns vom 8. bis 12. Dezember nach Düsseldorf. Fünf Tage, um auf das Jahr zurückzublicken und gemeinsam Zeit als Team zu verbringen.</p>
-<div class="hero-actions"><a href="#itinerary" class="btn btn-primary">Planung ansehen</a><a href="#overview" class="btn btn-secondary">Veranstaltungsdetails</a></div>
-</div><div class="hero-visual"><img src="images/team-indoor.jpg" alt="Das Noor Vision Team" width="800" height="500"></div></div></section>
-
-<section class="section" id="overview" aria-labelledby="overview-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-calendar-blank" aria-hidden="true"></i></div><div><h2 class="section-title" id="overview-title">Die Übersicht</h2><p class="section-lead">Alles Wichtige auf einen Blick.</p></div></header>
-<div class="stats-grid">
-<article class="stat-card"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-calendar-blank" aria-hidden="true"></i></div><div class="stat-label">Termin</div><div class="stat-value">8. - 12. Dezember 2026</div></article>
-<article class="stat-card"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-buildings" aria-hidden="true"></i></div><div class="stat-label">Hotel</div><div class="stat-value">Moxy Düsseldorf City</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Oststraße 86, 40210 Düsseldorf</span></a></article>
-<article class="stat-card"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-sun" aria-hidden="true"></i></div><div class="stat-label">Motto</div><div class="stat-value">Check-ins, Surfen &amp; Lichterglanz</div></article>
-</div></div></section>
-
-<section class="section" id="logistics" aria-labelledby="logistics-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-buildings" aria-hidden="true"></i></div><div><h2 class="section-title" id="logistics-title">Anreise &amp; Aufenthalt</h2><p class="section-lead">Ankommen, unterwegs sein und abreisen.</p></div></header>
-<div class="info-section"><div class="info-grid">
-<article class="info-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-calendar-blank" aria-hidden="true"></i></div><div class="info-content"><h3>Anreisetag</h3><p>Dienstag, 8. Dezember: Ankunft im Hotel, Check-in ab 15 Uhr. Um 18:15 Uhr treffen wir uns in der Lobby.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></article>
-<article class="info-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-taxi" aria-hidden="true"></i></div><div class="info-content"><h3>Unterwegs</h3><p>Am Donnerstag (08:30 Uhr) und Freitag (14:00 Uhr) treffen wir uns in der Hotel-Lobby und bestellen gemeinsam Uber.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></article>
-<article class="info-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-suitcase-rolling" aria-hidden="true"></i></div><div class="info-content"><h3>Abreise</h3><p>Samstag, 12. Dezember: Frühstück ab 08:00 Uhr, Check-out bis 12:00 Uhr.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></article>
-</div></div>
-<div class="important-locations">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-buildings" aria-hidden="true"></i></div><div><h3 class="section-title" id="important-locations-title">Wichtige Orte</h3><p class="section-lead">Die wichtigsten Locations.</p></div></header>
-<div class="location-grid">
-<article class="location-card"><div class="location-info"><p class="location-type">Hotel</p><h4 class="location-name">Moxy Düsseldorf City</h4><p class="location-detail">Oststraße 86, 40210 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></article>
-<article class="location-card"><div class="location-info"><p class="location-type">Year-End Check-ins</p><h4 class="location-name">COLLECTION Business Center</h4><p class="location-detail">Dreischeibenhaus, 40211 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>COLLECTION Business Center</span></a></div></article>
-<article class="location-card"><div class="location-info"><p class="location-type">Donnerstag &amp; Surfkurs</p><h4 class="location-name">Rheinriff Düsseldorf</h4><p class="location-detail">Hansaallee 321, 40549 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></article>
-<article class="location-card"><div class="location-info"><p class="location-type">Teamaktivität Freitag</p><h4 class="location-name">Your Showdown Düsseldorf</h4><p class="location-detail">Königsberger Straße 100, 40231 Düsseldorf-Flingern</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Your Showdown Düsseldorf</span></a></div></article>
-</div></div></div></section>
-
-<section class="section packing" id="packing" aria-labelledby="packing-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-suitcase-rolling" aria-hidden="true"></i></div><div><h2 class="section-title" id="packing-title">Was ihr packen solltet</h2><p class="section-lead">Das Wichtigste für eine Winterwoche in Düsseldorf.</p></div></header>
-<div class="packing-grid">
-<article class="packing-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-laptop" aria-hidden="true"></i></div><p>Euer Notebook. Bitte immer dabei haben!</p></article>
-<article class="packing-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-waves" aria-hidden="true"></i></div><p>Schwimmbad-Sachen für den Surfkurs am Donnerstag</p></article>
-<article class="packing-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-snowflake" aria-hidden="true"></i></div><p>Warme Kleidung für den Weihnachtsmarkt</p></article>
-<article class="packing-item"><div class="icon-wrap" aria-hidden="true"><i class="ph ph-camera" aria-hidden="true"></i></div><p>Handy, Kamera und gute Laune!</p></article>
-</div></div></section>
-
-<section class="section itinerary" id="itinerary" aria-labelledby="itinerary-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-calendar-blank" aria-hidden="true"></i></div><div><h2 class="section-title" id="itinerary-title">Unsere Planung</h2><p class="section-lead">Fünf Tage Check-ins, Surfen und Teamzeit.</p></div></header>
-<div class="timeline">
-<article class="day-card" id="day-1">
-<div class="day-head">
-<div class="day-image"><img src="images/duo-lounge.jpg" alt="Zwei Kollegen im Gespräch in Loungesesseln" loading="lazy"></div>
-<div class="day-banner"><div class="day-marker"><span class="day-number">8</span><span class="day-month">Dez</span></div><div class="day-title"><span class="day-name">Dienstag, 8. Dezember</span><h3>Anreise &amp; Willkommensessen</h3></div></div>
+<p class="hero-text">Das nächste Team-Event der Noor Vision GmbH führt uns vom 8. bis 12. Dezember nach Düsseldorf. Fünf Tage, um auf das Jahr zurückzublicken und gemeinsam Zeit als Team zu verbringen.</p>
+<div class="hero-actions"><a href="#itinerary" class="btn" data-variant="brand" data-size="lg">Planung ansehen <i class="ph ph-arrow-down" aria-hidden="true"></i></a><a href="#overview" class="btn" data-variant="on-dark" data-size="lg">Veranstaltungsdetails</a></div>
 </div>
-<div class="day-plan">
-<ul class="activity-list">
-<li class="activity-item"><span class="activity-time">15:00 - 18:00</span><div class="activity-body"><div class="activity-title">Ankunft im Hotel</div><p class="activity-desc">Check-in ab 15 Uhr möglich.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">18:15</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">19:00 - 22:00</span><div class="activity-body"><div class="activity-title">Abendessen</div><p class="activity-desc">Bistro Zicke</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Bistro Zicke</span></a></div></li>
-</ul>
+<figure class="hero-media"><img src="images/team-indoor.jpg" alt="Das Noor Vision Team" width="800" height="500"></figure>
+</div></section>
+
+<div class="wrap page">
+<section class="block" id="packing" aria-labelledby="packing-title">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-suitcase-rolling" aria-hidden="true"></i></span><div><h2 id="packing-title">Was ihr packen solltet</h2><p>Das Wichtigste für eine Winterwoche in Düsseldorf.</p></div></header>
+<ul class="checklist">
+<li class="card" data-reveal><span class="tile-icon"><i class="ph ph-laptop" aria-hidden="true"></i></span><span>Euer Notebook. Bitte immer dabei haben!</span></li>
+<li class="card" data-reveal><span class="tile-icon"><i class="ph ph-waves" aria-hidden="true"></i></span><span>Schwimmbad-Sachen für den Surfkurs am Donnerstag</span></li>
+<li class="card" data-reveal><span class="tile-icon"><i class="ph ph-snowflake" aria-hidden="true"></i></span><span>Warme Kleidung für den Weihnachtsmarkt</span></li>
+<li class="card" data-reveal><span class="tile-icon"><i class="ph ph-camera" aria-hidden="true"></i></span><span>Handy, Kamera und gute Laune!</span></li>
+</ul></section>
+
+<section class="block" id="overview" aria-labelledby="overview-title">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-calendar-blank" aria-hidden="true"></i></span><div><h2 id="overview-title">Die Übersicht</h2><p>Alles Wichtige auf einen Blick.</p></div></header>
+<div class="grid-3">
+<article class="card stat" data-reveal><header><p class="stat-label"><i class="ph ph-calendar-blank" aria-hidden="true"></i> Termin</p><h3>8. - 12. Dezember 2026</h3></header></article>
+<article class="card stat" data-reveal><header><p class="stat-label"><i class="ph ph-buildings" aria-hidden="true"></i> Hotel</p><h3>Moxy Düsseldorf City</h3></header><footer><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Oststraße 86, 40210 Düsseldorf</span></a></footer></article>
+<article class="card stat" data-reveal><header><p class="stat-label"><i class="ph ph-sun" aria-hidden="true"></i> Motto</p><h3>Check-ins, Surfen &amp; Lichterglanz</h3></header></article>
+</div></section>
+
+<section class="block" id="logistics" aria-labelledby="logistics-title">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-buildings" aria-hidden="true"></i></span><div><h2 id="logistics-title">Anreise &amp; Aufenthalt</h2><p>Ankommen, unterwegs sein und abreisen.</p></div></header>
+<div class="grid-3">
+<article class="card" data-reveal><header><span class="tile-icon"><i class="ph ph-calendar-blank" aria-hidden="true"></i></span><h3>Anreisetag</h3></header><section><p>Dienstag, 8. Dezember: Ankunft im Hotel, Check-in ab 15 Uhr. Um 18:15 Uhr treffen wir uns in der Lobby.</p></section><footer><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></footer></article>
+<article class="card" data-reveal><header><span class="tile-icon"><i class="ph ph-taxi" aria-hidden="true"></i></span><h3>Unterwegs</h3></header><section><p>Am Donnerstag (08:30 Uhr) und Freitag (14:00 Uhr) treffen wir uns in der Hotel-Lobby und bestellen gemeinsam Uber.</p></section><footer><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></footer></article>
+<article class="card" data-reveal><header><span class="tile-icon"><i class="ph ph-suitcase-rolling" aria-hidden="true"></i></span><h3>Abreise</h3></header><section><p>Samstag, 12. Dezember: Frühstück ab 08:00 Uhr, Check-out bis 12:00 Uhr.</p></section><footer><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></footer></article>
 </div>
+<div class="sub-block">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-buildings" aria-hidden="true"></i></span><div><h3 id="important-locations-title">Wichtige Orte</h3><p>Die wichtigsten Locations.</p></div></header>
+<div class="card table-card" data-reveal><div class="table-container"><table class="table">
+<thead><tr><th scope="col">Was</th><th scope="col">Ort</th><th scope="col">Adresse</th><th scope="col"><span class="sr-only">Google Maps</span></th></tr></thead>
+<tbody>
+<tr><td data-label="Was">Hotel</td><td data-label="Ort"><strong>Moxy Düsseldorf City</strong></td><td data-label="Adresse">Oststraße 86, 40210 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Moxy Düsseldorf City (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Was">Year-End Check-ins</td><td data-label="Ort"><strong>COLLECTION Business Center</strong></td><td data-label="Adresse">Dreischeibenhaus, 40211 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="COLLECTION Business Center (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Was">Donnerstag &amp; Surfkurs</td><td data-label="Ort"><strong>Rheinriff Düsseldorf</strong></td><td data-label="Adresse">Hansaallee 321, 40549 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Rheinriff Düsseldorf (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Was">Teamaktivität Freitag</td><td data-label="Ort"><strong>Your Showdown Düsseldorf</strong></td><td data-label="Adresse">Königsberger Straße 100, 40231 Düsseldorf-Flingern</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Your Showdown Düsseldorf (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section class="block" id="itinerary" aria-labelledby="itinerary-title">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-calendar-blank" aria-hidden="true"></i></span><div><h2 id="itinerary-title">Unsere Planung</h2><p>Fünf Tage Check-ins, Surfen und Teamzeit.</p></div></header>
+<div class="days">
+<article class="card day" id="day-1" data-reveal>
+<img src="images/duo-lounge.jpg" alt="Zwei Kollegen im Gespräch in Loungesesseln" loading="lazy">
+<header class="day-header">
+<div class="date-tile"><span class="date-number">8</span><span class="date-month">Dez</span></div>
+<div><p class="day-name">Dienstag, 8. Dezember</p><h3>Anreise &amp; Willkommensessen</h3></div>
+</header>
+<section><ol class="schedule">
+<li><time class="slot">15:00 - 18:00</time><div class="slot-body"><div class="slot-title">Ankunft im Hotel</div><p class="slot-text">Check-in ab 15 Uhr möglich.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">18:15</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">19:00 - 22:00</time><div class="slot-body"><div class="slot-title">Abendessen</div><p class="slot-text">Bistro Zicke</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Bistro Zicke</span></a></div></li>
+</ol></section>
 </article>
-
-<article class="day-card" id="day-2">
-<div class="day-head">
-<div class="day-image"><img src="images/trio-window.jpg" alt="Drei Kollegen arbeiten an einem Stehtisch" loading="lazy"></div>
-<div class="day-banner"><div class="day-marker"><span class="day-number">9</span><span class="day-month">Dez</span></div><div class="day-title"><span class="day-name">Mittwoch, 9. Dezember</span><h3>Year-End Check-ins</h3></div></div>
-</div>
-<div class="day-plan">
-<ul class="activity-list">
-<li class="activity-item"><span class="activity-time">07:30 - 08:30</span><div class="activity-body"><div class="activity-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">11:00 - 11:45</span><div class="activity-body"><div class="activity-title">Mittagessen</div><p class="activity-desc">Weihnachtsmarkt, „Grab and Go“.</p></div></li>
-<li class="activity-item"><span class="activity-time">12:00 - 18:00</span><div class="activity-body"><div class="activity-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li></ul></div><div class="activity-desc"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>In einem Raum finden die Mitarbeitergespräche statt, im anderen wird Video Content erstellt</li><li>Wer keinen Termin im Kalender hat, kann die Zeit frei verbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>COLLECTION Business Center</span></a></div></li>
-<li class="activity-item"><span class="activity-time">18:30</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">19:00 - 22:00</span><div class="activity-body"><div class="activity-title">Abendessen</div><p class="activity-desc">Zusje Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Zusje Düsseldorf</span></a></div></li>
-</ul>
-</div>
+<article class="card day" id="day-2" data-reveal>
+<img src="images/trio-window.jpg" alt="Drei Kollegen arbeiten an einem Stehtisch" loading="lazy">
+<header class="day-header">
+<div class="date-tile"><span class="date-number">9</span><span class="date-month">Dez</span></div>
+<div><p class="day-name">Mittwoch, 9. Dezember</p><h3>Year-End Check-ins</h3></div>
+</header>
+<section><ol class="schedule">
+<li><time class="slot">07:30 - 08:30</time><div class="slot-body"><div class="slot-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">11:00 - 11:45</time><div class="slot-body"><div class="slot-title">Mittagessen</div><p class="slot-text">Weihnachtsmarkt, „Grab and Go“.</p></div></li>
+<li><time class="slot">12:00 - 18:00</time><div class="slot-body"><div class="slot-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li></ul></div><div class="slot-text"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>In einem Raum finden die Mitarbeitergespräche statt, im anderen wird Video Content erstellt</li><li>Wer keinen Termin im Kalender hat, kann die Zeit frei verbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>COLLECTION Business Center</span></a></div></li>
+<li><time class="slot">18:30</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">19:00 - 22:00</time><div class="slot-body"><div class="slot-title">Abendessen</div><p class="slot-text">Zusje Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Zusje Düsseldorf</span></a></div></li>
+</ol></section>
 </article>
-
-<article class="day-card" id="day-3">
-<div class="day-head">
-<div class="day-image"><img src="images/duo-corridor.jpg" alt="Zwei Kollegen lachen vor einem Laptop" loading="lazy"></div>
-<div class="day-banner"><div class="day-marker"><span class="day-number">10</span><span class="day-month">Dez</span></div><div class="day-title"><span class="day-name">Donnerstag, 10. Dezember</span><h3>Rheinriff &amp; Surfkurs</h3></div></div>
-</div>
-<div class="day-plan">
-<ul class="activity-list">
-<li class="activity-item"><span class="activity-time">07:00 - 08:00</span><div class="activity-body"><div class="activity-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">08:30</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><p class="activity-desc">Wir bestellen Uber und fahren zum Rheinriff.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">09:00 - 12:30</span><div class="activity-body"><div class="activity-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li><li>Gemeinsames Arbeiten in einem separaten Raum</li></ul></div><div class="activity-desc"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>Das gesamte Team ist vor Ort im Rheinriff</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
-<li class="activity-item"><span class="activity-time">12:30 - 13:15</span><div class="activity-body"><div class="activity-title">Mittagessen</div><p class="activity-desc">Im Rheinriff.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
-<li class="activity-item"><span class="activity-time">13:15 - 15:00</span><div class="activity-body"><div class="activity-title"><ul class="bullets"><li>Video Content Erstellung</li><li>Gemeinsames Arbeiten in einem separaten Raum</li></ul></div><div class="activity-desc"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>Das gesamte Team ist vor Ort im Rheinriff</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
-<li class="activity-item"><span class="activity-time">15:00 - 17:00</span><div class="activity-body"><div class="activity-title">Surfkurs</div><div class="activity-desc"><ul class="bullets"><li>15:00 - 15:15 Umziehen</li><li>15:15 - 15:30 Theorie</li><li>15:30 - 17:00 Surfkurs</li><li>Bitte Sachen wie bei einem Schwimmbadbesuch mitbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
-<li class="activity-item"><span class="activity-time">18:30</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">19:00 - 22:00</span><div class="activity-body"><div class="activity-title">Abendessen</div><p class="activity-desc">Green Light District</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Green Light District</span></a></div></li>
-</ul>
-</div>
+<article class="card day" id="day-3" data-reveal>
+<img src="images/duo-corridor.jpg" alt="Zwei Kollegen lachen vor einem Laptop" loading="lazy">
+<header class="day-header">
+<div class="date-tile"><span class="date-number">10</span><span class="date-month">Dez</span></div>
+<div><p class="day-name">Donnerstag, 10. Dezember</p><h3>Rheinriff &amp; Surfkurs</h3></div>
+</header>
+<section><ol class="schedule">
+<li><time class="slot">07:00 - 08:00</time><div class="slot-body"><div class="slot-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">08:30</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><p class="slot-text">Wir bestellen Uber und fahren zum Rheinriff.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">09:00 - 12:30</time><div class="slot-body"><div class="slot-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li><li>Gemeinsames Arbeiten in einem separaten Raum</li></ul></div><div class="slot-text"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>Das gesamte Team ist vor Ort im Rheinriff</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
+<li><time class="slot">12:30 - 13:15</time><div class="slot-body"><div class="slot-title">Mittagessen</div><p class="slot-text">Im Rheinriff.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
+<li><time class="slot">13:15 - 15:00</time><div class="slot-body"><div class="slot-title"><ul class="bullets"><li>Video Content Erstellung</li><li>Gemeinsames Arbeiten in einem separaten Raum</li></ul></div><div class="slot-text"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>Das gesamte Team ist vor Ort im Rheinriff</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
+<li><time class="slot">15:00 - 17:00</time><div class="slot-body"><div class="slot-title">Surfkurs</div><div class="slot-text"><ul class="bullets"><li>15:00 - 15:15 Umziehen</li><li>15:15 - 15:30 Theorie</li><li>15:30 - 17:00 Surfkurs</li><li>Bitte Sachen wie bei einem Schwimmbadbesuch mitbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Rheinriff Düsseldorf</span></a></div></li>
+<li><time class="slot">18:30</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">19:00 - 22:00</time><div class="slot-body"><div class="slot-title">Abendessen</div><p class="slot-text">Green Light District</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Green Light District</span></a></div></li>
+</ol></section>
 </article>
-
-<article class="day-card" id="day-4">
-<div class="day-head">
-<div class="day-image"><img src="images/team-balcony-cheer.jpg" alt="Das Team jubelt auf einem Balkon" loading="lazy"></div>
-<div class="day-banner"><div class="day-marker"><span class="day-number">11</span><span class="day-month">Dez</span></div><div class="day-title"><span class="day-name">Freitag, 11. Dezember</span><h3>Check-ins &amp; Teamaktivität</h3></div></div>
-</div>
-<div class="day-plan">
-<ul class="activity-list">
-<li class="activity-item"><span class="activity-time">07:30 - 08:30</span><div class="activity-body"><div class="activity-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">09:00 - 13:00</span><div class="activity-body"><div class="activity-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li></ul></div><div class="activity-desc"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>In einem Raum finden die Mitarbeitergespräche statt, im anderen wird Video Content erstellt</li><li>Wer keinen Termin im Kalender hat, kann die Zeit frei verbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>COLLECTION Business Center</span></a></div></li>
-<li class="activity-item"><span class="activity-time">13:00 - 14:00</span><div class="activity-body"><div class="activity-title">Mittagessen</div><p class="activity-desc">Weihnachtsmarkt, „Grab and Go“, Foodcourt o. ä.</p></div></li>
-<li class="activity-item"><span class="activity-time">14:00</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><p class="activity-desc">Wir bestellen Uber und fahren zur Teamaktivität.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">14:30 - 17:00</span><div class="activity-body"><div class="activity-title">Teamaktivität: Your Showdown</div><p class="activity-desc">Vom Hotel ca. 20 Minuten mit der Bahn.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Your Showdown Düsseldorf</span></a></div></li>
-<li class="activity-item"><span class="activity-time">18:40</span><div class="activity-body"><div class="activity-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">19:00 - 22:00</span><div class="activity-body"><div class="activity-title">Abendessen</div><p class="activity-desc">Korea Haus</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Korea Haus Düsseldorf</span></a></div></li>
-</ul>
-</div>
+<article class="card day" id="day-4" data-reveal>
+<img src="images/team-balcony-cheer.jpg" alt="Das Team jubelt auf einem Balkon" loading="lazy">
+<header class="day-header">
+<div class="date-tile"><span class="date-number">11</span><span class="date-month">Dez</span></div>
+<div><p class="day-name">Freitag, 11. Dezember</p><h3>Check-ins &amp; Teamaktivität</h3></div>
+</header>
+<section><ol class="schedule">
+<li><time class="slot">07:30 - 08:30</time><div class="slot-body"><div class="slot-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">09:00 - 13:00</time><div class="slot-body"><div class="slot-title"><ul class="bullets"><li>Year-End Check-in</li><li>Video Content Erstellung</li></ul></div><div class="slot-text"><ul class="bullets"><li>Jeder Termin steht bereits im Teams-Kalender</li><li>In einem Raum finden die Mitarbeitergespräche statt, im anderen wird Video Content erstellt</li><li>Wer keinen Termin im Kalender hat, kann die Zeit frei verbringen</li></ul></div><a href="https://www.google.com/maps/search/?api=1&amp;query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>COLLECTION Business Center</span></a></div></li>
+<li><time class="slot">13:00 - 14:00</time><div class="slot-body"><div class="slot-title">Mittagessen</div><p class="slot-text">Weihnachtsmarkt, „Grab and Go“, Foodcourt o. ä.</p></div></li>
+<li><time class="slot">14:00</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><p class="slot-text">Wir bestellen Uber und fahren zur Teamaktivität.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">14:30 - 17:00</time><div class="slot-body"><div class="slot-title">Teamaktivität: Your Showdown</div><p class="slot-text">Vom Hotel ca. 20 Minuten mit der Bahn.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Your Showdown Düsseldorf</span></a></div></li>
+<li><time class="slot">18:40</time><div class="slot-body"><div class="slot-title">Treffpunkt in der Hotel-Lobby</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">19:00 - 22:00</time><div class="slot-body"><div class="slot-title">Abendessen</div><p class="slot-text">Korea Haus</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Korea Haus Düsseldorf</span></a></div></li>
+</ol></section>
 </article>
-
-<article class="day-card" id="day-5">
-<div class="day-head">
-<div class="day-image"><img src="images/team-balcony.jpg" alt="Das Team auf einem Balkon" loading="lazy"></div>
-<div class="day-banner"><div class="day-marker"><span class="day-number">12</span><span class="day-month">Dez</span></div><div class="day-title"><span class="day-name">Samstag, 12. Dezember</span><h3>Abreise</h3></div></div>
-</div>
-<div class="day-plan">
-<ul class="activity-list">
-<li class="activity-item"><span class="activity-time">08:00 - 09:00</span><div class="activity-body"><div class="activity-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-<li class="activity-item"><span class="activity-time">10:00 - 12:00</span><div class="activity-body"><div class="activity-title">Check-out</div><p class="activity-desc">Check-out bis 12 Uhr.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
-</ul>
-</div>
+<article class="card day" id="day-5" data-reveal>
+<img src="images/team-balcony.jpg" alt="Das Team auf einem Balkon" loading="lazy">
+<header class="day-header">
+<div class="date-tile"><span class="date-number">12</span><span class="date-month">Dez</span></div>
+<div><p class="day-name">Samstag, 12. Dezember</p><h3>Abreise</h3></div>
+</header>
+<section><ol class="schedule">
+<li><time class="slot">08:00 - 09:00</time><div class="slot-body"><div class="slot-title">Frühstück im Hotel</div><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+<li><time class="slot">10:00 - 12:00</time><div class="slot-body"><div class="slot-title">Check-out</div><p class="slot-text">Check-out bis 12 Uhr.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Moxy Düsseldorf City</span></a></div></li>
+</ol></section>
 </article>
-</div></div></section>
+</div></section>
 
-<section class="section" id="dining" aria-labelledby="dining-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-fork-knife" aria-hidden="true"></i></div><div><h2 class="section-title" id="dining-title">Essen &amp; Hinweise zur Ernährung</h2><p class="section-lead">Unsere Abendessen und wo ihr sie findet.</p></div></header>
-<div class="dining-note"><h3>Wichtiger Hinweis zur Ernährung</h3>
-<p>Wenn ihr Allergien, Unverträglichkeiten oder Ernährungseinschränkungen habt, gebt uns bitte so schnell wie möglich Bescheid.</p></div>
-<div class="restaurant-grid">
-<article class="restaurant-card"><div class="restaurant-info"><p class="restaurant-occasion">Abendessen Dienstag</p><h3 class="restaurant-name">Bistro Zicke</h3><p class="restaurant-cuisine">Bäckerstraße 5a, 40213 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Bistro Zicke</span></a></div></article>
-<article class="restaurant-card"><div class="restaurant-info"><p class="restaurant-occasion">Abendessen Mittwoch</p><h3 class="restaurant-name">Zusje Düsseldorf</h3><p class="restaurant-cuisine">Mühlenstraße 32, 40213 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Zusje Düsseldorf</span></a></div></article>
-<article class="restaurant-card"><div class="restaurant-info"><p class="restaurant-occasion">Abendessen Donnerstag</p><h3 class="restaurant-name">Green Light District</h3><p class="restaurant-cuisine">Klosterstraße 38, 40211 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Green Light District</span></a></div></article>
-<article class="restaurant-card"><div class="restaurant-info"><p class="restaurant-occasion">Abendessen Freitag</p><h3 class="restaurant-name">Korea Haus Düsseldorf</h3><p class="restaurant-cuisine">Bismarckstraße 66, 40210 Düsseldorf</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="map-link"><i class="ph ph-map-pin" aria-hidden="true"></i><span>Korea Haus Düsseldorf</span></a></div></article>
-</div></div></section>
+<section class="block" id="dining" aria-labelledby="dining-title">
+<header class="block-head" data-reveal><span class="block-icon"><i class="ph ph-fork-knife" aria-hidden="true"></i></span><div><h2 id="dining-title">Essen &amp; Hinweise zur Ernährung</h2><p>Unsere Abendessen und wo ihr sie findet.</p></div></header>
+<div class="alert" data-reveal><i class="ph ph-info" aria-hidden="true"></i><h3>Wichtiger Hinweis zur Ernährung</h3><section><p>Wenn ihr Allergien, Unverträglichkeiten oder Ernährungseinschränkungen habt, gebt uns bitte so schnell wie möglich Bescheid.</p></section></div>
+<div class="card table-card" data-reveal><div class="table-container"><table class="table">
+<thead><tr><th scope="col">Tag</th><th scope="col">Restaurant</th><th scope="col">Details</th><th scope="col"><span class="sr-only">Google Maps</span></th></tr></thead>
+<tbody>
+<tr><td data-label="Tag">Abendessen Dienstag</td><td data-label="Restaurant"><strong>Bistro Zicke</strong></td><td data-label="Details">Bäckerstraße 5a, 40213 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Bistro Zicke (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Tag">Abendessen Mittwoch</td><td data-label="Restaurant"><strong>Zusje Düsseldorf</strong></td><td data-label="Details">Mühlenstraße 32, 40213 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Zusje Düsseldorf (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Tag">Abendessen Donnerstag</td><td data-label="Restaurant"><strong>Green Light District</strong></td><td data-label="Details">Klosterstraße 38, 40211 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Green Light District (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+<tr><td data-label="Tag">Abendessen Freitag</td><td data-label="Restaurant"><strong>Korea Haus Düsseldorf</strong></td><td data-label="Details">Bismarckstraße 66, 40210 Düsseldorf</td><td class="cell-action"><a href="https://www.google.com/maps/search/?api=1&amp;query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf" target="_blank" rel="noopener noreferrer" class="btn" data-variant="outline" data-size="sm" aria-label="Korea Haus Düsseldorf (Google Maps)"><i class="ph ph-map-pin" aria-hidden="true"></i> Maps</a></td></tr>
+</tbody></table></div></div>
+</section>
+</div>
   </main>
 
-  <footer class="site-footer" role="contentinfo"><div class="footer-inner"><div class="footer-message">
-<h2>Bereit für Düsseldorf?</h2>
-<p>Wir freuen uns auf die gemeinsamen Tage mit euch! Gebt uns bitte Bescheid, wenn ihr besondere Ernährungswünsche habt.</p>
-<p class="footer-claim">Visionen in Realität verwandeln.</p></div>
-<div class="footer-bottom"><img src="../assets/logo.png" alt="Noor Vision GmbH" class="footer-logo" width="103" height="46">
-<p class="footer-copyright">© 2026 Noor Vision GmbH. Alle Rechte vorbehalten.</p></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner">
+<div><h2>Bereit für Düsseldorf?</h2><p>Wir freuen uns auf die gemeinsamen Tage mit euch! Gebt uns bitte Bescheid, wenn ihr besondere Ernährungswünsche habt.</p><p class="footer-claim">Visionen in Realität verwandeln.</p></div>
+<div class="footer-meta"><img src="../assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"><p>© 2026 Noor Vision GmbH. Alle Rechte vorbehalten.</p></div>
+</div></footer>
 
-  <div class="print-actions" aria-label="Drucken oder als PDF speichern">
-    <button type="button" class="btn-print" id="btn-print"><i class="ph ph-printer" aria-hidden="true"></i> Drucken / Als PDF speichern</button>
-  </div>
+  <button type="button" class="btn print-button" data-variant="secondary" id="btn-print"><i class="ph ph-printer" aria-hidden="true"></i> Drucken / Als PDF speichern</button>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>

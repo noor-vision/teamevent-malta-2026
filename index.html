@@ -8,44 +8,51 @@
   <title>Noor Vision Team Events</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basecoat-css@1.3.0/dist/basecoat.cdn.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
   <link rel="stylesheet" href="styles/styles.css">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  <header class="site-header" role="banner">
-    <div class="header-inner">
-      <div class="header-start">
-        <a href="index.html" class="logo-link" aria-label="Noor Vision - Team Events, back to top">
-          <img src="assets/logo.png" alt="Noor Vision GmbH Logo" class="logo-img" width="103" height="46">
-        </a>
-      </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo-link" aria-label="Noor Vision - Team Events, back to top"><img src="assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"></a>
       <div class="header-end">
-        <div class="lang-switch" aria-label="Change language">
-          <span class="lang-current" aria-current="page" title="English"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg></span><span class="lang-label">EN</span></span>
-          <a href="index-de.html" lang="de" title="Deutsch"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="10" y="0" fill="#000"/><rect width="60" height="10" y="10" fill="#DD0000"/><rect width="60" height="10" y="20" fill="#FFCE00"/></svg></span><span class="lang-label">DE</span></a>
-        </div>
+        <div class="lang-switch" aria-label="Change language"><span class="lang-link is-current" aria-current="page" title="English"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></svg></span>EN</span><a class="lang-link" href="index-de.html" lang="de" title="Deutsch"><span class="lang-flag" aria-hidden="true"><svg viewBox="0 0 60 30" width="20" height="14" aria-hidden="true" focusable="false"><rect width="60" height="10" y="0" fill="#000"/><rect width="60" height="10" y="10" fill="#DD0000"/><rect width="60" height="10" y="20" fill="#FFCE00"/></svg></span>DE</a></div>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-<section class="section" aria-labelledby="hub-title"><div class="section-inner">
-<header class="section-header"><div class="section-icon" aria-hidden="true"><i class="ph ph-users-three" aria-hidden="true"></i></div><div><h1 class="section-title" id="hub-title">Team Events</h1><p class="section-lead">Where we have been, and where we meet next.</p></div></header>
+<div class="wrap page">
+<section class="block" aria-labelledby="hub-title">
+<header class="block-head hub-head"><span class="block-icon"><i class="ph ph-users-three" aria-hidden="true"></i></span><div><h1 id="hub-title">Team Events</h1><p>Where we have been, and where we meet next.</p></div></header>
 <div class="event-list">
-<a class="event-card is-current" href="duesseldorf/index.html"><img src="duesseldorf/images/team-indoor.jpg" alt="The Noor Vision team standing together">
-<div class="event-info"><span class="event-status">Current event</span><h2>Düsseldorf Onsite 2026</h2><span class="event-date"><i class="ph ph-calendar-blank" aria-hidden="true"></i><time datetime="2026-12-08">8 - 12 December 2026</time></span>
-<p>Year-end check-ins, surfing and Christmas market season.</p><span class="btn btn-primary">Open event <i class="ph ph-arrow-right" aria-hidden="true"></i></span></div></a>
-<a class="event-card is-past" href="malta/index.html"><img src="assets/images/hero.jpg" alt="Sunny Blue Lagoon in Malta with crystal clear turquoise water">
-<div class="event-info"><span class="event-status">Past event</span><h2>Malta Onsite 2026</h2><span class="event-date"><i class="ph ph-calendar-blank" aria-hidden="true"></i><time datetime="2026-06-17">17 - 20 June 2026</time></span>
-<p>Workshop, strategy and a day on the catamaran in St. Julian's.</p><span class="btn btn-outline">Open event <i class="ph ph-arrow-right" aria-hidden="true"></i></span></div></a>
-</div></div></section>
+<article class="card event-card is-current" data-reveal>
+<img src="duesseldorf/images/team-indoor.jpg" alt="The Noor Vision team standing together">
+<div class="event-body">
+<header><span class="badge" data-variant="brand">Current event</span><h2>Düsseldorf Onsite 2026</h2>
+<p class="event-date"><i class="ph ph-calendar-blank" aria-hidden="true"></i><time datetime="2026-12-08">8 - 12 December 2026</time></p></header>
+<section><p>Year-end check-ins, surfing and Christmas market season.</p></section>
+<footer><a class="btn stretched" href="duesseldorf/index.html" data-variant="brand">Open event <i class="ph ph-arrow-right" aria-hidden="true"></i></a></footer>
+</div></article>
+<article class="card event-card is-past" data-reveal>
+<img src="assets/images/hero.jpg" alt="Sunny Blue Lagoon in Malta with crystal clear turquoise water">
+<div class="event-body">
+<header><span class="badge" data-variant="outline">Past event</span><h2>Malta Onsite 2026</h2>
+<p class="event-date"><i class="ph ph-calendar-blank" aria-hidden="true"></i><time datetime="2026-06-17">17 - 20 June 2026</time></p></header>
+<section><p>Workshop, strategy and a day on the catamaran in St. Julian's.</p></section>
+<footer><a class="btn stretched" href="malta/index.html" data-variant="outline">Open event <i class="ph ph-arrow-right" aria-hidden="true"></i></a></footer>
+</div></article>
+</div></section>
+</div>
   </main>
 
-  <footer class="site-footer" role="contentinfo"><div class="footer-inner"><div class="footer-bottom">
-<img src="assets/logo.png" alt="Noor Vision GmbH" class="footer-logo" width="103" height="46">
-<p class="footer-copyright">© 2026 Noor Vision GmbH. All rights reserved.</p></div></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-meta"><img src="assets/logo.png" alt="Noor Vision GmbH" width="103" height="46"><p>© 2026 Noor Vision GmbH. All rights reserved.</p></div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -9,6 +9,7 @@ Researched December 2026 for the Noor Vision team event sites. Sources at the bo
 | Page-load and scroll reveals, staggered cards, mobile menu | **GSAP 3.15.1** + ScrollTrigger | Already in `script.js`. Since Webflow bought it, GSAP and *all* its former paid plugins (SplitText, MorphSVG, ScrollSmoother...) are free, also for commercial use. GSAP 4 is still beta: stay on 3.x. |
 | Simple hover, focus, colour changes | **Plain CSS transitions** with the motion tokens | No JavaScript needed; respects `prefers-reduced-motion` in one place. |
 | Moving between the hub and an event page | **CSS View Transitions** (`@view-transition { navigation: auto; }`) | Native cross-page fade, no library. Browsers that don't support it just load the page normally. |
+| UI components | **Basecoat 1.3.0** (CSS from jsdelivr) | shadcn/ui's look and component set as plain CSS classes for static HTML: card, badge, button, alert, table. No React, no build step. Themed with our tokens through its CSS variables. |
 | Icons | **Phosphor Icons 2.1.2** (web font, regular weight) | One consistent outline family, 1,500+ icons, one CSS file. Class names: `ph ph-<name>` (phosphoricons.com). |
 
 ## The libraries compared
@@ -23,7 +24,7 @@ Researched December 2026 for the Noor Vision team event sites. Sources at the bo
 
 - Source: `design-tokens/tokens.json`, in the **Design Tokens Format Module 2025.10**, the first stable version of the W3C community-group format (published 28 October 2025). Tools such as Style Dictionary, Tokens Studio (Figma) and Terrazzo read it, so the same file can feed Figma later.
 - `npm run build` turns it into:
-  - `styles/_tokens.scss`: Sass variables used by the partials (`$color-primary`, `$space-md`, `$border-radius`...).
+  - `styles/_tokens.scss`: Sass variables used by `styles.scss` (`$color-primary`, `$space-md`, `$border-radius`...).
   - `styles/_custom-properties.scss`: the same values as CSS variables on `:root` (`--color-primary`...), for inline styles, JavaScript and future themes.
 - Token groups: `nv` (brand palette), `color` (roles: bg, surface, text, primary, accent, border, shadow), `font`, `space`, `border-radius(-lg)`, `shadow`, `transition`, `ease`, `duration`.
 - Rule: components use `color.*` role tokens, not the raw `nv.*` palette, so a later colour change happens in one place.
@@ -31,6 +32,7 @@ Researched December 2026 for the Noor Vision team event sites. Sources at the bo
 
 ## Sources
 
+- [Basecoat](https://basecoatui.com/) · [basecoat-css on npm](https://www.npmjs.com/package/basecoat-css)
 - [Webflow makes GSAP 100% free](https://webflow.com/blog/gsap-becomes-free) · [GSAP pricing](https://www.gsap.com/pricing/) · [GSAP standard license](https://gsap.com/community/standard-license/)
 - [Motion feature comparison](https://motion.dev/docs/feature-comparison) · [Motion vs Anime.js](https://learnwithhasan.com/js-libraries/compare/motion-vs-anime-js/)
 - [web.dev: New to the web platform in October 2026](https://web.dev/blog/web-platform-10-2026) (scroll-driven animations Baseline) · [WebKit: Interop 2026](https://webkit.org/?p=17818) (View Transitions)

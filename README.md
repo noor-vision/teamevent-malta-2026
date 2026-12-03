@@ -14,7 +14,7 @@ content/<event>.en.json   Text, times, places, pictures of one event (one file p
 content/<event>.de.json
 design-tokens/tokens.json Colours, type, spacing, corners, shadows, motion (W3C design token format 2025.10)
 scripts/build.mjs         Builds tokens -> Sass/CSS variables, and content -> all pages + hub
-styles/*.scss             Component styles (use the tokens: $color-primary, $space-md, $border-radius...)
+styles/styles.scss        Layout + brand on top of Basecoat (use the tokens: $color-primary, $space-md, $border-radius...)
 script.js                 GSAP animations, mobile menu, print button, search
 <event>/images/           Pictures for that event (Malta's are in assets/images/)
 docs/design-libraries.md  Why GSAP, Phosphor icons, View Transitions, and the token format
@@ -36,7 +36,9 @@ The hub labels (current / upcoming / past) are decided when the build runs. Afte
 ## Change the design
 
 - Colours, spacing, corners, shadows, motion: edit `design-tokens/tokens.json`, then `npm run build`.
-- Layout of a component: edit the matching partial in `styles/`, then `npm run build`.
+- Layout of a component: edit `styles/styles.scss`, then `npm run build`.
+- UI components (card, badge, button, alert, table) come from **Basecoat 1.3.0** (shadcn/ui for plain HTML, loaded from jsdelivr). Variants are attributes: `<a class="btn" data-variant="outline" data-size="sm">`. Its theme variables (`--primary`, `--radius`, `--font-sans`) are set from our tokens at the top of `styles.scss`.
+- Type: Montserrat only (Google Fonts, 400-800).
 - Page structure (sections, markup): edit the templates in `scripts/build.mjs`; every event page changes with it.
 
 ## Standards
