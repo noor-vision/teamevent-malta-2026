@@ -1,10 +1,10 @@
 {
   "name": "teamevent-malta-2026",
   "version": "1.0.0",
-  "description": "Noor Vision GmbH Malta Onsite 2026 Team Event Website",
+  "description": "Noor Vision GmbH team event websites (hub + one page per event)",
   "private": true,
   "scripts": {
-    "build": "sass styles/styles.scss styles/styles.css --style=expanded --source-map",
+    "build": "node scripts/build.mjs && sass styles/styles.scss styles/styles.css --style=expanded --source-map",
     "watch": "sass styles/styles.scss styles/styles.css --style=expanded --source-map --watch",
     "serve": "python -m http.server 8000"
   },

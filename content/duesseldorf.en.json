@@ -1,0 +1,527 @@
+{
+  "lang": "en",
+  "title": "Düsseldorf Onsite 2026 | Noor Vision GmbH Team Event",
+  "description": "Noor Vision GmbH Düsseldorf Onsite 2026 Team Event - 8-12 December 2026.",
+  "hero": {
+    "icon": "calendar-blank",
+    "label": "It's Christmas market season!",
+    "title": [
+      "Düsseldorf Onsite",
+      "2026"
+    ],
+    "subtitle": "Team Event Announcement",
+    "text": "The next Noor Vision GmbH team event brings us to Düsseldorf from 8 to 12 December. Five days to look back on the year and spend quality time together as a team.",
+    "buttons": [
+      "View planning",
+      "Event Details"
+    ],
+    "image": "duesseldorf/images/team-indoor.jpg",
+    "alt": "The Noor Vision team standing together"
+  },
+  "nav": [
+    "Overview",
+    "Logistics",
+    "Packing",
+    "Planning",
+    "Dining"
+  ],
+  "overview": {
+    "icon": "calendar-blank",
+    "title": "The Overview",
+    "lead": "Everything you need to know at a glance.",
+    "stats": [
+      {
+        "icon": "calendar-blank",
+        "label": "Dates",
+        "value": "8 - 12 December 2026",
+        "map": null
+      },
+      {
+        "icon": "buildings",
+        "label": "Hotel",
+        "value": "Moxy Düsseldorf City",
+        "map": {
+          "label": "Oststraße 86, 40210 Düsseldorf",
+          "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "icon": "sun",
+        "label": "Vibe",
+        "value": "Check-ins, Surf & Christmas Lights",
+        "map": null
+      }
+    ]
+  },
+  "logistics": {
+    "icon": "buildings",
+    "title": "Arrival & Stay",
+    "lead": "How we arrive, get around and head home.",
+    "items": [
+      {
+        "icon": "calendar-blank",
+        "title": "Arrival Day",
+        "text": "Tuesday, 8th December: arrive at the hotel, check-in from 15:00. We meet in the lobby at 18:15.",
+        "map": {
+          "label": "Moxy Düsseldorf City",
+          "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "icon": "taxi",
+        "title": "Getting Around",
+        "text": "On Thursday (08:30) and Friday (14:00) we meet in the hotel lobby and order Ubers together.",
+        "map": {
+          "label": "Moxy Düsseldorf City",
+          "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "icon": "suitcase-rolling",
+        "title": "Departure",
+        "text": "Saturday, 12th December: breakfast from 08:00, check-out until 12:00.",
+        "map": {
+          "label": "Moxy Düsseldorf City",
+          "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+        }
+      }
+    ],
+    "locations": {
+      "icon": "buildings",
+      "title": "Important Locations",
+      "lead": "Key venues for the onsite.",
+      "cards": [
+        {
+          "type": "Hotel",
+          "name": "Moxy Düsseldorf City",
+          "detail": "Oststraße 86, 40210 Düsseldorf",
+          "map": {
+            "label": "Moxy Düsseldorf City",
+            "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+          }
+        },
+        {
+          "type": "Year-End Check-ins",
+          "name": "COLLECTION Business Center",
+          "detail": "Dreischeibenhaus, 40211 Düsseldorf",
+          "map": {
+            "label": "COLLECTION Business Center",
+            "href": "https://www.google.com/maps/search/?api=1&query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf"
+          }
+        },
+        {
+          "type": "Thursday & Surf Course",
+          "name": "Rheinriff Düsseldorf",
+          "detail": "Hansaallee 321, 40549 Düsseldorf",
+          "map": {
+            "label": "Rheinriff Düsseldorf",
+            "href": "https://www.google.com/maps/search/?api=1&query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf"
+          }
+        },
+        {
+          "type": "Friday Team Activity",
+          "name": "Your Showdown Düsseldorf",
+          "detail": "Königsberger Straße 100, 40231 Düsseldorf-Flingern",
+          "map": {
+            "label": "Your Showdown Düsseldorf",
+            "href": "https://www.google.com/maps/search/?api=1&query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern"
+          }
+        }
+      ]
+    }
+  },
+  "packing": {
+    "icon": "suitcase-rolling",
+    "title": "What To Pack",
+    "lead": "Essentials for a winter week in Düsseldorf.",
+    "items": [
+      {
+        "icon": "laptop",
+        "text": "Your notebook. Please always have it with you!"
+      },
+      {
+        "icon": "waves",
+        "text": "Swimming-pool things for the surf course on Thursday"
+      },
+      {
+        "icon": "snowflake",
+        "text": "Warm clothes for the Christmas market"
+      },
+      {
+        "icon": "camera",
+        "text": "Phone, camera, and energy!"
+      }
+    ]
+  },
+  "planning": {
+    "icon": "calendar-blank",
+    "title": "Our Planning",
+    "lead": "Five days of check-ins, surfing and team time.",
+    "days": [
+      {
+        "image": "duesseldorf/images/duo-lounge.jpg",
+        "alt": "Two colleagues talking in lounge chairs",
+        "number": "8",
+        "month": "Dec",
+        "name": "Tuesday, 8th December",
+        "theme": "Arrival & Welcome Dinner",
+        "dress": "",
+        "items": [
+          {
+            "time": "15:00 - 18:00",
+            "title": "Arrival at the hotel",
+            "text": "Check-in is possible from 15:00.",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "18:15",
+            "title": "Meet in the hotel lobby",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "19:00 - 22:00",
+            "title": "Dinner",
+            "text": "Bistro Zicke",
+            "map": {
+              "label": "Bistro Zicke",
+              "href": "https://www.google.com/maps/search/?api=1&query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      },
+      {
+        "image": "duesseldorf/images/trio-window.jpg",
+        "alt": "Three colleagues working at a high table",
+        "number": "9",
+        "month": "Dec",
+        "name": "Wednesday, 9th December",
+        "theme": "Year-End Check-ins",
+        "dress": "",
+        "items": [
+          {
+            "time": "07:30 - 08:30",
+            "title": "Breakfast at the hotel",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "11:00 - 11:45",
+            "title": "Lunch",
+            "text": "Christmas market, \"grab and go\".",
+            "map": null
+          },
+          {
+            "time": "12:00 - 18:00",
+            "title": [
+              "Year-End Check-in",
+              "Video Content Creation"
+            ],
+            "text": [
+              "Everyone with a time slot already has it in their Teams calendar",
+              "Check-ins take place in one room, video content is created in the other",
+              "No slot in your calendar on this day? The time is yours"
+            ],
+            "map": {
+              "label": "COLLECTION Business Center",
+              "href": "https://www.google.com/maps/search/?api=1&query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "18:30",
+            "title": "Meet in the hotel lobby",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "19:00 - 22:00",
+            "title": "Dinner",
+            "text": "Zusje Düsseldorf",
+            "map": {
+              "label": "Zusje Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      },
+      {
+        "image": "duesseldorf/images/duo-corridor.jpg",
+        "alt": "Two colleagues laughing over a laptop",
+        "number": "10",
+        "month": "Dec",
+        "name": "Thursday, 10th December",
+        "theme": "Rheinriff & Surf Course",
+        "dress": "",
+        "items": [
+          {
+            "time": "07:00 - 08:00",
+            "title": "Breakfast at the hotel",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "08:30",
+            "title": "Meet in the hotel lobby",
+            "text": "We order Ubers to Rheinriff.",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "09:00 - 12:30",
+            "title": [
+              "Year-End Check-in",
+              "Video Content Creation",
+              "Working together in a separate room"
+            ],
+            "text": [
+              "Your time slot is in your Teams calendar",
+              "The whole team is on site at Rheinriff"
+            ],
+            "map": {
+              "label": "Rheinriff Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "12:30 - 13:15",
+            "title": "Lunch",
+            "text": "At Rheinriff.",
+            "map": {
+              "label": "Rheinriff Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "13:15 - 15:00",
+            "title": [
+              "Video Content Creation",
+              "Working together in a separate room"
+            ],
+            "text": [
+              "Your time slot is in your Teams calendar",
+              "The whole team is on site at Rheinriff"
+            ],
+            "map": {
+              "label": "Rheinriff Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "15:00 - 17:00",
+            "title": "Surf course",
+            "text": [
+              "15:00 - 15:15 Changing",
+              "15:15 - 15:30 Theory",
+              "15:30 - 17:00 Surfing",
+              "Please bring what you would take to a swimming pool"
+            ],
+            "map": {
+              "label": "Rheinriff Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Rheinriff+D%C3%BCsseldorf%2C+Hansaallee+321%2C+40549+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "18:30",
+            "title": "Meet in the hotel lobby",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "19:00 - 22:00",
+            "title": "Dinner",
+            "text": "Green Light District",
+            "map": {
+              "label": "Green Light District",
+              "href": "https://www.google.com/maps/search/?api=1&query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      },
+      {
+        "image": "duesseldorf/images/team-balcony-cheer.jpg",
+        "alt": "The team cheering on a balcony",
+        "number": "11",
+        "month": "Dec",
+        "name": "Friday, 11th December",
+        "theme": "Check-ins & Team Activity",
+        "dress": "",
+        "items": [
+          {
+            "time": "07:30 - 08:30",
+            "title": "Breakfast at the hotel",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "09:00 - 13:00",
+            "title": [
+              "Year-End Check-in",
+              "Video Content Creation"
+            ],
+            "text": [
+              "Everyone with a time slot already has it in their Teams calendar",
+              "Check-ins take place in one room, video content is created in the other",
+              "No slot in your calendar on this day? The time is yours"
+            ],
+            "map": {
+              "label": "COLLECTION Business Center",
+              "href": "https://www.google.com/maps/search/?api=1&query=COLLECTION+Business+Center%2C+Dreischeibenhaus%2C+40211+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "13:00 - 14:00",
+            "title": "Lunch",
+            "text": "Christmas market, \"grab and go\", food court or similar.",
+            "map": null
+          },
+          {
+            "time": "14:00",
+            "title": "Meet in the hotel lobby",
+            "text": "We order Ubers to the team activity.",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "14:30 - 17:00",
+            "title": "Team activity: Your Showdown",
+            "text": "About 20 minutes from the hotel by train.",
+            "map": {
+              "label": "Your Showdown Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Your+Showdown+D%C3%BCsseldorf%2C+K%C3%B6nigsberger+Stra%C3%9Fe+100%2C+40231+D%C3%BCsseldorf-Flingern"
+            }
+          },
+          {
+            "time": "18:40",
+            "title": "Meet in the hotel lobby",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "19:00 - 22:00",
+            "title": "Dinner",
+            "text": "Korea Haus",
+            "map": {
+              "label": "Korea Haus Düsseldorf",
+              "href": "https://www.google.com/maps/search/?api=1&query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      },
+      {
+        "image": "duesseldorf/images/team-balcony.jpg",
+        "alt": "The team on a balcony",
+        "number": "12",
+        "month": "Dec",
+        "name": "Saturday, 12th December",
+        "theme": "Departure",
+        "dress": "",
+        "items": [
+          {
+            "time": "08:00 - 09:00",
+            "title": "Breakfast at the hotel",
+            "text": "",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          },
+          {
+            "time": "10:00 - 12:00",
+            "title": "Check-out",
+            "text": "Check-out until 12:00.",
+            "map": {
+              "label": "Moxy Düsseldorf City",
+              "href": "https://www.google.com/maps/search/?api=1&query=Moxy+D%C3%BCsseldorf+City%2C+Oststra%C3%9Fe+86%2C+40210+D%C3%BCsseldorf"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "dining": {
+    "icon": "fork-knife",
+    "title": "Dining & Dietary Notes",
+    "lead": "Our dinners and where to find them.",
+    "noteTitle": "Important Dietary Note",
+    "note": [
+      "If you have allergies, intolerances or dietary restrictions, please let us know as soon as possible."
+    ],
+    "restaurants": [
+      {
+        "occasion": "Tuesday Dinner",
+        "name": "Bistro Zicke",
+        "detail": "Bäckerstraße 5a, 40213 Düsseldorf",
+        "map": {
+          "label": "Bistro Zicke",
+          "href": "https://www.google.com/maps/search/?api=1&query=Bistro+Zicke%2C+B%C3%A4ckerstra%C3%9Fe+5a%2C+40213+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "occasion": "Wednesday Dinner",
+        "name": "Zusje Düsseldorf",
+        "detail": "Mühlenstraße 32, 40213 Düsseldorf",
+        "map": {
+          "label": "Zusje Düsseldorf",
+          "href": "https://www.google.com/maps/search/?api=1&query=Zusje+D%C3%BCsseldorf%2C+M%C3%BChlenstra%C3%9Fe+32%2C+40213+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "occasion": "Thursday Dinner",
+        "name": "Green Light District",
+        "detail": "Klosterstraße 38, 40211 Düsseldorf",
+        "map": {
+          "label": "Green Light District",
+          "href": "https://www.google.com/maps/search/?api=1&query=Green+Light+District%2C+Klosterstra%C3%9Fe+38%2C+40211+D%C3%BCsseldorf"
+        }
+      },
+      {
+        "occasion": "Friday Dinner",
+        "name": "Korea Haus Düsseldorf",
+        "detail": "Bismarckstraße 66, 40210 Düsseldorf",
+        "map": {
+          "label": "Korea Haus Düsseldorf",
+          "href": "https://www.google.com/maps/search/?api=1&query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "title": "Ready for Düsseldorf?",
+    "text": "We can't wait to spend these days with all of you! Please let us know your dietary needs.",
+    "claim": "Transforming visions into reality."
+  },
+  "event": {
+    "start": "2026-12-08",
+    "end": "2026-12-12",
+    "dates": "8 - 12 December 2026",
+    "summary": "Year-end check-ins, surfing and Christmas market season."
+  }
+}

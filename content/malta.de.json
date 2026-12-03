@@ -1,0 +1,354 @@
+{
+  "lang": "de",
+  "title": "Malta Onsite 2026 | Noor Vision GmbH Team Event",
+  "description": "Noor Vision GmbH Malta Onsite 2026 Team Offsite Event - 17.-20. Juni 2026 in St. Julian's, Malta.",
+  "hero": {
+    "icon": "sun",
+    "label": "Holt eure Sonnenbrillen raus!",
+    "title": [
+      "Malta Onsite",
+      "2026"
+    ],
+    "subtitle": "Ankündigung Team Offsite",
+    "text": "Wir freuen uns sehr, euch mitteilen zu dürfen, dass das nächste Noor Vision GmbH Corporate Team Event uns ins Herz des Mittelmeers führt. Wir fliegen nach Malta! Diese Reise soll unsere harte Arbeit feiern, uns auf unsere kommenden Ziele ausrichten und vor allem Zeit für einander als Team bedeuten.",
+    "buttons": [
+      "Planung ansehen",
+      "Veranstaltungsdetails"
+    ],
+    "image": "assets/images/hero.jpg",
+    "alt": "Sonnige Blue Lagoon auf Malta mit kristallklarem türkisfarbenem Wasser"
+  },
+  "nav": [
+    "Übersicht",
+    "Logistik",
+    "Packliste",
+    "Planung",
+    "Essen"
+  ],
+  "overview": {
+    "icon": "calendar-blank",
+    "title": "Die Übersicht",
+    "lead": "Alles, was ihr auf einen Blick wissen müsst.",
+    "stats": [
+      {
+        "icon": "calendar-blank",
+        "label": "Datum",
+        "value": "17. - 20. Juni 2026",
+        "map": null
+      },
+      {
+        "icon": "buildings",
+        "label": "Hotel",
+        "value": "St. Julian's, Malta",
+        "map": {
+          "label": "St. Julian's, Malta",
+          "href": "https://www.google.com/maps/search/?api=1&query=St+Julian's,+Malta"
+        }
+      },
+      {
+        "icon": "sun",
+        "label": "Stimmung",
+        "value": "Sonne, Meer & Strategie",
+        "map": null
+      }
+    ]
+  },
+  "logistics": {
+    "icon": "airplane-tilt",
+    "title": "Flug & Anreise",
+    "lead": "Wie wir anreisen, wo wir wohnen und wie wir abreisen.",
+    "items": [
+      {
+        "icon": "airplane-tilt",
+        "title": "Flüge",
+        "text": "Individuelle Flugbuchungen werden basierend auf euren Abflugstädten finalisiert: Düsseldorf, Frankfurt, Hamburg, Nürnberg und Dresden.",
+        "map": null
+      },
+      {
+        "icon": "calendar-blank",
+        "title": "Anreisetag",
+        "text": "Wir nehmen ein Uber vom Malta International Airport zum Hotel am 17. Juni. Die Zimmer sind ab 15:00 Uhr bezugsfertig. Ihr könnt eure Koffer abgeben, die Gegend erkunden oder direkt an den Rooftop-Pool gehen!",
+        "map": {
+          "label": "Malta International Airport",
+          "href": "https://www.google.com/maps/search/?api=1&query=Malta+International+Airport"
+        }
+      },
+      {
+        "icon": "airplane-tilt",
+        "title": "Abreise",
+        "text": "Am Samstag, den 20. Juni, bringt uns ein privater Transfer zurück zum Malta International Airport für die Rückflüge nach Deutschland.",
+        "map": {
+          "label": "Malta International Airport",
+          "href": "https://www.google.com/maps/search/?api=1&query=Malta+International+Airport"
+        }
+      }
+    ],
+    "locations": {
+      "icon": "buildings",
+      "title": "Wichtige Orte",
+      "lead": "Wichtige Veranstaltungsorte für den Offsite.",
+      "cards": [
+        {
+          "type": "Hotel",
+          "name": "be.Hotel St. Julian's",
+          "detail": "Unser Basislager in St. George's Bay.",
+          "map": {
+            "label": "be.Hotel St. Julian's",
+            "href": "https://www.google.com/maps/search/?api=1&query=be.HOTEL,+St+Julian's,+Malta"
+          }
+        },
+        {
+          "type": "Meetingraum",
+          "name": "Hyatt Regency Malta",
+          "detail": "St. George’s Bay, St. Julian's, STJ 3311, Malta.",
+          "map": {
+            "label": "Hyatt Regency Malta",
+            "href": "https://www.google.com/maps/search/?api=1&query=Hyatt+Regency+Malta,+St+George's+Bay,+St+Julian's,+STJ+3311"
+          }
+        },
+        {
+          "type": "Treffpunkt Freitag",
+          "name": "Marina Di Valletta",
+          "detail": "Triq San Maison, Pietà, Malta.",
+          "map": {
+            "label": "Marina Di Valletta",
+            "href": "https://www.google.com/maps/search/?api=1&query=Marina+Di+Valletta,+Triq+San+Maison,+Pieta,+Malta"
+          }
+        },
+        {
+          "type": "Flughafen",
+          "name": "Malta International Airport",
+          "detail": "Ankunfts- und Abreisepunkt.",
+          "map": {
+            "label": "Malta International Airport",
+            "href": "https://www.google.com/maps/search/?api=1&query=Malta+International+Airport"
+          }
+        }
+      ]
+    }
+  },
+  "packing": {
+    "icon": "suitcase-rolling",
+    "title": "Was ihr packen solltet",
+    "lead": "Das Wesentliche für einen sonnigen Malta-Trip.",
+    "items": [
+      {
+        "icon": "sun",
+        "text": "Leichte Sommerkleidung (Malta im Juni = warm & sonnig!)"
+      },
+      {
+        "icon": "sailboat",
+        "text": "Badebekleidung + Badetuch für den Katamaran"
+      },
+      {
+        "icon": "sun",
+        "text": "Sonnenbrille, Hut, Sonnencreme mit hohem Lichtschutzfaktor"
+      },
+      {
+        "icon": "buildings",
+        "text": "Leichte Jacke/Pullover für kühle Abende"
+      },
+      {
+        "icon": "calendar-blank",
+        "text": "Handy, Kamera und gute Laune!"
+      }
+    ]
+  },
+  "planning": {
+    "icon": "calendar-blank",
+    "title": "Unsere Planung",
+    "lead": "Vier Tage Strategie, Sonne und Teamgeist.",
+    "days": [
+      {
+        "image": "assets/images/arrivals-hall.jpg",
+        "alt": "Flughafen-Ankunftsbereich mit Reisenden",
+        "number": "17",
+        "month": "Jun",
+        "name": "Mittwoch, 17. Juni",
+        "theme": "Anreise & Welcome-Abend",
+        "dress": "Lässig / Entspannt",
+        "items": [
+          {
+            "time": "Tagsüber",
+            "title": "Anreise & Check-in",
+            "text": "Anreise, Check-in und Einzug ins Hotel.",
+            "map": {
+              "label": "be.Hotel St. Julian's",
+              "href": "https://www.google.com/maps/search/?api=1&query=be.HOTEL,+St+Julian's,+Malta"
+            }
+          },
+          {
+            "time": "19:30",
+            "title": "Kickoff-Dinner",
+            "text": "Kuya Asian Restaurant - Thailändische & japanische Street Food, nur 2 Minuten Fußweg vom Hotel entfernt.",
+            "map": {
+              "label": "Kuya Asian Restaurant",
+              "href": "https://www.google.com/maps/search/?api=1&query=Kuya+Asian+Pub,+St+Julian's,+Malta"
+            }
+          }
+        ]
+      },
+      {
+        "image": "assets/images/malta-sunny.jpg",
+        "alt": "Sonnige Ansicht von Valletta, Malta",
+        "number": "18",
+        "month": "Jun",
+        "name": "Donnerstag, 18. Juni",
+        "theme": "Workshop & Strategietag",
+        "dress": "Business Casual für den Workshop; Smart Casual zum Dinner",
+        "items": [
+          {
+            "time": "Morgens",
+            "title": "Frühstücksbuffet",
+            "text": "Reichhaltiges Frühstücksbuffet im Fornelli Restaurant.",
+            "map": {
+              "label": "be.Hotel St. Julian's",
+              "href": "https://www.google.com/maps/search/?api=1&query=be.HOTEL,+St+Julian's,+Malta"
+            }
+          },
+          {
+            "time": "08:30 - 17:00",
+            "title": "Noor Vision Team Workshop",
+            "text": "Privater Konferenzraum im Hyatt Regency Malta, St. George’s Bay, St. Julian's, STJ 3311, Malta. Ca. 8 Minuten Fußweg vom Hotel entfernt.",
+            "map": {
+              "label": "Hyatt Regency Malta",
+              "href": "https://maps.app.goo.gl/7aioLk4p9HUzRw3X8"
+            }
+          },
+          {
+            "time": "20:00",
+            "title": "Team-Dinner",
+            "text": "The Avenue Restaurant - Italienisches Festmahl im Hafenviertel Portomaso.",
+            "map": {
+              "label": "The Avenue Restaurant",
+              "href": "https://www.google.com/maps/search/?api=1&query=The+Avenue+Restaurant,+One+Portomaso,+St+Julian's,+Malta"
+            }
+          }
+        ]
+      },
+      {
+        "image": "assets/images/catamaran-water.jpg",
+        "alt": "Weißer Katamaran an einem Pier im ruhigen Wasser",
+        "number": "19",
+        "month": "Jun",
+        "name": "Freitag, 19. Juni",
+        "theme": "Sonne, Meer & Segeln",
+        "dress": "Badebekleidung, Shorts, T-Shirts, Sonnenhut, Sonnencreme!",
+        "items": [
+          {
+            "time": "Morgens",
+            "title": "Hotel-Frühstück",
+            "text": "Frühstück im Hotel, bevor wir in See stechen.",
+            "map": {
+              "label": "be.Hotel St. Julian's",
+              "href": "https://www.google.com/maps/search/?api=1&query=be.HOTEL,+St+Julian's,+Malta"
+            }
+          },
+          {
+            "time": "Tagsüber",
+            "title": "Privater Katamaran-Ausflug",
+            "text": [
+              "Private Yacht über Sail Malta!",
+              "Blue Lagoon, Schwimmen, Schnorcheln",
+              "Premium BBQ-Mittagessen (Steak & Fisch) + Open Bar",
+              "Treffpunkt ist Marina Di Valletta, Triq San Maison, Pietà, Malta",
+              "Wir benötigen Ubers, es sind ca. 5 km entfernt"
+            ],
+            "map": {
+              "label": "Marina Di Valletta",
+              "href": "https://www.google.com/maps/search/?api=1&query=Marina+Di+Valletta,+Triq+San+Maison,+Pieta,+Malta"
+            }
+          },
+          {
+            "time": "Abends",
+            "title": "Freier Abend",
+            "text": "Erkundet das Nachtleben von St. Julian's in eigener Geschwindigkeit.",
+            "map": {
+              "label": "St. Julian's, Malta",
+              "href": "https://www.google.com/maps/search/?api=1&query=St+Julian's,+Malta"
+            }
+          }
+        ]
+      },
+      {
+        "image": "assets/images/plane-flying.jpg",
+        "alt": "Flugzeug steigt in einen strahlend blauen Himmel auf",
+        "number": "20",
+        "month": "Jun",
+        "name": "Samstag, 20. Juni",
+        "theme": "Abreise",
+        "dress": "Bequeme Reisekleidung",
+        "items": [
+          {
+            "time": "Morgens",
+            "title": "Letztes gemeinsames Frühstück",
+            "text": "Letztes gemeinsames Frühstück und Check-out bis 11:00 Uhr.",
+            "map": {
+              "label": "be.Hotel St. Julian's",
+              "href": "https://www.google.com/maps/search/?api=1&query=be.HOTEL,+St+Julian's,+Malta"
+            }
+          },
+          {
+            "time": "Tagsüber",
+            "title": "Flughafentransfer",
+            "text": "Privater Transfer zurück zum Malta International Airport für die Rückflüge nach Deutschland.",
+            "map": {
+              "label": "Malta International Airport",
+              "href": "https://www.google.com/maps/search/?api=1&query=Malta+International+Airport"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "dining": {
+    "icon": "fork-knife",
+    "title": "Essen & Hinweise zur Ernährung",
+    "lead": "Gruppenmahlzeiten, Restaurants und wichtige Hinweise zur Ernährung.",
+    "noteTitle": "Wichtiger Hinweis zur Ernährung",
+    "note": [
+      "<strong>Alle Gruppenmahlzeiten sind komplett schweinefleischfrei.</strong>",
+      "Falls ihr zusätzliche Allergien, Unverträglichkeiten (glutenfrei, laktosefrei) oder Ernährungsbesonderheiten habt, lasst es uns bitte so schnell wie möglich wissen."
+    ],
+    "restaurants": [
+      {
+        "occasion": "Mittwoch Kickoff-Dinner",
+        "name": "Kuya Asian Restaurant",
+        "detail": "Thailändische & japanische Street Food",
+        "map": {
+          "label": "Kuya Asian Restaurant",
+          "href": "https://www.google.com/maps/search/?api=1&query=Kuya+Asian+Pub,+St+Julian's,+Malta"
+        }
+      },
+      {
+        "occasion": "Donnerstag Team-Dinner",
+        "name": "The Avenue Restaurant",
+        "detail": "Italienisches Festmahl",
+        "map": {
+          "label": "The Avenue Restaurant",
+          "href": "https://www.google.com/maps/search/?api=1&query=The+Avenue+Restaurant,+One+Portomaso,+St+Julian's,+Malta"
+        }
+      },
+      {
+        "occasion": "Frühstück",
+        "name": "Fornelli Restaurant",
+        "detail": "Reichhaltiges Frühstücksbuffet",
+        "map": {
+          "label": "Fornelli Restaurant",
+          "href": "https://www.google.com/maps/search/?api=1&query=Fornelli+Restaurant,+be.HOTEL,+St+Julian's,+Malta"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "title": "Bereit für Malta?",
+    "text": "Wir können es kaum erwarten, mit euch allen in Malta zu landen! Bitte bestätigt den Erhalt und teilt uns eure Ernährungsbedürfnisse mit.",
+    "claim": "Visionen in Realität verwandeln."
+  },
+  "event": {
+    "start": "2026-06-17",
+    "end": "2026-06-20",
+    "dates": "17. - 20. Juni 2026",
+    "summary": "Workshop, Strategie und ein Tag auf dem Katamaran in St. Julian's."
+  }
+}

@@ -73,7 +73,7 @@
     min-width: 2rem;
     height: 2rem;
     padding: 0 $space-sm;
-    border-radius: 8px;
+    border-radius: $border-radius;
   }
 
   .lang-flag {
@@ -86,7 +86,11 @@
     overflow: hidden;
     flex-shrink: 0;
 
-    svg {
+    svg,
+    i.ph {
+      font-size: 100%;
+      line-height: 1;
+      text-align: center;
       width: 100%;
       height: 100%;
       display: block;
@@ -119,7 +123,7 @@
   padding: $space-sm $space-md;
   background: rgba($nv-off-white, 0.1);
   border: 1px solid rgba($nv-off-white, 0.2);
-  border-radius: 8px;
+  border-radius: $border-radius;
   color: $nv-off-white;
   font-size: 0.9rem;
   transition: background $transition-fast, border-color $transition-fast, width $transition-fast;
@@ -162,7 +166,7 @@
   color: $nv-off-white;
   font-weight: 500;
   font-size: 0.95rem;
-  border-radius: 8px;
+  border-radius: $border-radius;
   transition: background $transition-fast, color $transition-fast;
 
   &:hover, &:focus {
@@ -190,14 +194,18 @@
   color: $nv-off-white;
   cursor: pointer;
   padding: $space-sm;
-  border-radius: 8px;
+  border-radius: $border-radius;
   transition: background $transition-fast;
 
   &:hover, &:focus {
     background: rgba(255, 255, 255, 0.1);
   }
 
-  svg {
+  svg,
+  i.ph {
+    font-size: 28px;
+    line-height: 1;
+    text-align: center;
     width: 28px;
     height: 28px;
   }
@@ -243,7 +251,7 @@
   background: rgba($color-accent, 0.15);
   color: $color-accent;
   padding: $space-sm $space-md;
-  border-radius: 999px;
+  border-radius: $border-radius;
   font-weight: 600;
   font-size: 0.875rem;
   text-transform: uppercase;
@@ -251,7 +259,11 @@
   margin-bottom: $space-lg;
   border: 1px solid rgba($color-accent, 0.25);
 
-  svg {
+  svg,
+  i.ph {
+    font-size: 18px;
+    line-height: 1;
+    text-align: center;
     width: 18px;
     height: 18px;
     flex-shrink: 0;
@@ -299,7 +311,11 @@
     }
   }
 
-  svg {
+  svg,
+  i.ph {
+    font-size: 20px;
+    line-height: 1;
+    text-align: center;
     width: 20px;
     height: 20px;
     flex-shrink: 0;

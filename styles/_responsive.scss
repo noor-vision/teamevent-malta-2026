@@ -20,16 +20,6 @@
   .hero-description {
     max-width: 60ch;
   }
-
-  .day-content {
-    grid-template-columns: 1fr;
-  }
-
-  .day-image {
-    order: -1;
-    aspect-ratio: 16 / 9;
-    max-height: 320px;
-  }
 }
 
 @include respond-to(mobile) {
@@ -75,32 +65,17 @@
     padding: $space-xl $space-md;
   }
 
-  .day-card {
-    margin-left: 0;
+  .day-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .day-banner {
+    gap: $space-md;
+    padding: $space-md;
+  }
+
+  .activity-item {
     grid-template-columns: 1fr;
-    gap: $space-lg;
-
-    &::before {
-      display: none;
-    }
-  }
-
-  .day-marker {
-    flex-direction: row;
-    align-items: baseline;
-    gap: $space-sm;
-  }
-
-  .day-name {
-    font-size: 0.875rem;
-  }
-
-  .day-number {
-    font-size: 2rem;
-  }
-
-  .timeline::before {
-    display: none;
   }
 
   .info-section,

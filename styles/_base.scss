@@ -102,3 +102,10 @@ p {
     top: 0;
   }
 }
+
+// Native cross-page transition between hub and event pages (progressive: ignored where unsupported)
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
