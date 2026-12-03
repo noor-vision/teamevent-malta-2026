@@ -44,7 +44,7 @@ write('styles/_custom-properties.scss', banner + ':root {\n' + Object.entries(fl
 
 // ---------------------------------------------------------------- pages
 // Markup follows Basecoat (shadcn/ui for plain HTML, basecoatui.com): .card with header/section/footer,
-// .badge, .btn[data-variant][data-size], .alert, .table inside .table-container. Icons: Phosphor.
+// .badge, .btn[data-variant][data-size], .alert. Icons: Phosphor.
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const icon = (n) => `<i class="ph ph-${n}" aria-hidden="true"></i>`;
 const bullets = (items) => `<ul class="bullets">${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
@@ -60,12 +60,12 @@ const NAV_INDEX = { overview: 0, logistics: 1, packing: 2, itinerary: 3, dining:
 
 const UI = {
   en: { skip: 'Skip to main content', top: 'back to top', mainNav: 'Main navigation', langs: 'Change language', search: 'Search...', searchLabel: 'Search this page',
-        menu: 'Toggle navigation menu', print: 'Print / Save PDF', all: 'All events', dress: 'Dress code:', rights: 'All rights reserved.', photos: 'Photos:',
+        menu: 'Toggle navigation menu', print: 'Download as PDF', all: 'All events', dress: 'Dress code:', rights: 'All rights reserved.', photos: 'Photos:',
         hubDesc: 'All Noor Vision GmbH team events.', hubLead: 'Where we have been, and where we meet next.', open: 'Open event',
         place: 'Place', address: 'Address', what: 'What', restaurant: 'Restaurant', details: 'Details', day: 'Day',
         status: { current: 'Current event', upcoming: 'Upcoming event', past: 'Past event' } },
   de: { skip: 'Zum Hauptinhalt springen', top: 'zurück nach oben', mainNav: 'Hauptnavigation', langs: 'Sprache wechseln', search: 'Suchen...', searchLabel: 'Diese Seite durchsuchen',
-        menu: 'Navigationsmenü umschalten', print: 'Drucken / Als PDF speichern', all: 'Alle Events', dress: 'Dress code:', rights: 'Alle Rechte vorbehalten.', photos: 'Fotos:',
+        menu: 'Navigationsmenü umschalten', print: 'Als PDF herunterladen', all: 'Alle Events', dress: 'Dress code:', rights: 'Alle Rechte vorbehalten.', photos: 'Fotos:',
         hubDesc: 'Alle Team-Events der Noor Vision GmbH.', hubLead: 'Wo wir waren und wo wir uns als Nächstes treffen.', open: 'Zum Event',
         place: 'Ort', address: 'Adresse', what: 'Was', restaurant: 'Restaurant', details: 'Details', day: 'Tag',
         status: { current: 'Aktuelles Event', upcoming: 'Kommendes Event', past: 'Vergangenes Event' } },
@@ -153,11 +153,12 @@ ${x.items.map((a) => `<li><time class="slot">${esc(a.time)}</time><div class="sl
 </ol></section>
 </article>`;
 
-  const table = (cols, rows) => `<div class="card table-card" data-reveal><div class="table-container"><table class="table">
-<thead><tr>${cols.map((c) => `<th scope="col">${c}</th>`).join('')}<th scope="col"><span class="sr-only">Google Maps</span></th></tr></thead>
-<tbody>
-${rows.map((r) => `<tr>${r.cells.map((c, i) => `<td data-label="${cols[i]}">${i === 1 ? `<strong>${esc(c)}</strong>` : esc(c)}</td>`).join('')}<td class="cell-action">${mapButton(r.map)}</td></tr>`).join('\n')}
-</tbody></table></div></div>`;
+  // Place cards: the occasion is the title; place and address carry icons instead of labels. Cards wrap, they never scroll.
+  const places = (rows, placeIcon) => `<div class="grid-places">
+${rows.map((r) => `<article class="card place-card" data-reveal><header><h3>${esc(r.title)}</h3></header>
+<section><p class="place-line">${icon(placeIcon)}<strong>${esc(r.name)}</strong></p><p class="place-line">${icon('map-pin')}<span>${esc(r.detail)}</span></p></section>
+${r.map ? `<footer>${mapButton(r.map)}</footer>` : ''}</article>`).join('\n')}
+</div>`;
 
   const sections = {
     packing: `<section class="block" id="packing" aria-labelledby="packing-title">
@@ -177,7 +178,7 @@ ${lo.items.map((i) => `<article class="card" data-reveal><header><span class="ti
 </div>
 <div class="sub-block">
 ${blockHead(lo.locations, 'important-locations-title', 'h3')}
-${table([ui.what, ui.place, ui.address], lo.locations.cards.map((c) => ({ cells: [c.type, c.name, c.detail], map: c.map })))}
+${places(lo.locations.cards.map((c) => ({ title: c.type, name: c.name, detail: c.detail, map: c.map })), 'buildings')}
 </div></section>`,
     itinerary: `<section class="block" id="itinerary" aria-labelledby="itinerary-title">
 ${blockHead(pl, 'itinerary-title')}
@@ -187,7 +188,7 @@ ${pl.days.map(day).join('\n')}
     dining: `<section class="block" id="dining" aria-labelledby="dining-title">
 ${blockHead(dn, 'dining-title')}
 <div class="alert" data-reveal>${icon('info')}<h3>${esc(dn.noteTitle)}</h3><section>${dn.note.map((p) => `<p>${p}</p>`).join('')}</section></div>
-${table([ui.day, ui.restaurant, ui.details], dn.restaurants.map((r) => ({ cells: [r.occasion, r.name, r.detail], map: r.map })))}
+${places(dn.restaurants.map((r) => ({ title: r.occasion, name: r.name, detail: r.detail, map: r.map })), 'fork-knife')}
 </section>`,
   };
 
@@ -211,7 +212,7 @@ ${SECTIONS.map((id) => sections[id]).join('\n\n')}
   </main>
 
 ${siteFooter(root, ui, ft, d.credits)}
-  <button type="button" class="btn print-button" data-variant="secondary" id="btn-print">${icon('printer')} ${ui.print}</button>
+  <button type="button" class="btn print-button" data-variant="secondary" data-size="icon-lg" id="btn-print" aria-label="${ui.print}" title="${ui.print}">${icon('download-simple')}</button>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@${VERSIONS.gsap}/dist/ScrollTrigger.min.js"></script>

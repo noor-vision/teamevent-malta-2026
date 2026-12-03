@@ -198,8 +198,8 @@
         "focus": "50% 8%"
       },
       {
-        "image": "duesseldorf/images/check-in-meeting.webp",
-        "alt": "Zwei Kolleginnen im Gespräch am Tisch mit Laptop",
+        "image": "duesseldorf/images/team-check-ins.webp",
+        "alt": "Drei Noor-Vision-Kollegen arbeiten gemeinsam am Laptop am Fenster",
         "number": "9",
         "month": "Dez",
         "name": "Mittwoch, 9. Dezember",
@@ -256,7 +256,7 @@
             }
           }
         ],
-        "focus": "50% 25%"
+        "focus": "50% 35%"
       },
       {
         "image": "duesseldorf/images/indoor-surf.webp",
@@ -361,8 +361,8 @@
         "focus": "50% 60%"
       },
       {
-        "image": "duesseldorf/images/team-showdown.webp",
-        "alt": "Kolleg:innen beim Armdrücken, die anderen jubeln und filmen",
+        "image": "duesseldorf/images/team-cheer.webp",
+        "alt": "Das Noor-Vision-Team jubelt gemeinsam auf einem Balkon",
         "number": "11",
         "month": "Dez",
         "name": "Freitag, 11. Dezember",
@@ -436,7 +436,8 @@
               "href": "https://www.google.com/maps/search/?api=1&query=Korea+Haus+D%C3%BCsseldorf%2C+Bismarckstra%C3%9Fe+66%2C+40210+D%C3%BCsseldorf"
             }
           }
-        ]
+        ],
+        "focus": "50% 62%"
       },
       {
         "image": "duesseldorf/images/departure-suitcase.webp",
@@ -535,10 +536,6 @@
     {
       "text": "Weihnachtsmarkt und Hotel: Kürschner, CC0 (Wikimedia Commons)",
       "href": "https://commons.wikimedia.org/wiki/User:K%C3%BCrschner"
-    },
-    {
-      "text": "Meeting und Teamaktivität: Unsplash",
-      "href": "https://unsplash.com/license"
     },
     {
       "text": "Koffer: Nilo Velez, CC0 (WordPress Photo Directory)",
